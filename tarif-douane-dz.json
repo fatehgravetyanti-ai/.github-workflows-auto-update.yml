@@ -1,11 +1,20 @@
 {
-  "version": "2026.12.6",
-  "updatedAt": "2026-12-05T18:00:00.000Z",
+  "version": "2026.12.05.1704",
+  "updatedAt": "2026-12-05T17:04:13.767Z",
   "items": [
     {
       "code_hs": "3304.10.00.00",
       "designation": "Produits de maquillage pour les lèvres (Rouge à lèvres, gloss, baume)",
-      "keywords": ["rouge a levres", "lipstick", "gloss", "baume levres", "maquillage levres", "احمر شفاه", "غلوس", "مكياج الشفاه"],
+      "keywords": [
+        "rouge a levres",
+        "lipstick",
+        "gloss",
+        "baume levres",
+        "maquillage levres",
+        "احمر شفاه",
+        "غلوس",
+        "مكياج الشفاه"
+      ],
       "micro_import": {
         "statut": "AUTORISE",
         "reference_legale": "Décret 25-170 (art. 6 & 9) & LF 2026 (art. 143) — Cosmétiques grand public admis (hors dispositifs médicaux)",
@@ -38,7 +47,30 @@
     {
       "code_hs": "3304.99.00.00",
       "designation": "Produits cosmétiques et soins de la peau (crèmes, sérums, fond de teint, écrans solaires)",
-      "keywords": ["cosmetique", "cosmetiques", "maquillage", "fond de teint", "mascara", "eyeliner", "palette", "creme", "serum", "soin visage", "hydratant", "ecran solaire", "creme solaire", "parapharmacie", "skincare", "تجميل", "كريم", "سيروم", "واقي شمس", "مكياج", "ماكياج", "ماسكارا"],
+      "keywords": [
+        "cosmetique",
+        "cosmetiques",
+        "maquillage",
+        "fond de teint",
+        "mascara",
+        "eyeliner",
+        "palette",
+        "creme",
+        "serum",
+        "soin visage",
+        "hydratant",
+        "ecran solaire",
+        "creme solaire",
+        "parapharmacie",
+        "skincare",
+        "تجميل",
+        "كريم",
+        "سيروم",
+        "واقي شمس",
+        "مكياج",
+        "ماكياج",
+        "ماسكارا"
+      ],
       "micro_import": {
         "statut": "AUTORISE",
         "reference_legale": "Décret 25-170 (art. 6 & 9) & LF 2026 (art. 143) — Cosmétiques grand public admis (hors produits médicaux)",
@@ -71,7 +103,17 @@
     {
       "code_hs": "3303.00.00.00",
       "designation": "Parfums, eaux de parfum et eaux de toilette",
-      "keywords": ["parfum", "parfums", "eau de toilette", "eau de parfum", "cologne", "brume", "عطر", "عطور", "ريحت"],
+      "keywords": [
+        "parfum",
+        "parfums",
+        "eau de toilette",
+        "eau de parfum",
+        "cologne",
+        "brume",
+        "عطر",
+        "عطور",
+        "ريحت"
+      ],
       "micro_import": {
         "statut": "AUTORISE",
         "reference_legale": "Décret 25-170 (art. 6 & 9) & LF 2026 (art. 143) — Parfums grand public admis via licence annuelle ANAE",
@@ -104,7 +146,15 @@
     {
       "code_hs": "6704.19.00.00",
       "designation": "Faux cils et extensions de cils (sans colle chimique non étiquetée)",
-      "keywords": ["faux cils", "cils", "extension cils", "extensions cils", "cils magnetiques", "رموش", "رموش اصطناعية"],
+      "keywords": [
+        "faux cils",
+        "cils",
+        "extension cils",
+        "extensions cils",
+        "cils magnetiques",
+        "رموش",
+        "رموش اصطناعية"
+      ],
       "micro_import": {
         "statut": "AUTORISE",
         "reference_legale": "Décret 25-170 & LF 2026 (art. 143) — Accessoires esthétiques admis ANAE",
@@ -136,7 +186,27 @@
     {
       "code_hs": "6204.62.00.00",
       "designation": "Vêtements et articles d'habillement neufs (hommes, femmes, enfants)",
-      "keywords": ["vetement", "vetements", "habit", "habits", "robe", "pantalon", "tshirt", "t-shirt", "chemise", "pret a porter", "textile", "pull", "veste", "ملابس", "ألبسة", "قميص", "سروال", "فستان", "حوايج"],
+      "keywords": [
+        "vetement",
+        "vetements",
+        "habit",
+        "habits",
+        "robe",
+        "pantalon",
+        "tshirt",
+        "t-shirt",
+        "chemise",
+        "pret a porter",
+        "textile",
+        "pull",
+        "veste",
+        "ملابس",
+        "ألبسة",
+        "قميص",
+        "سروال",
+        "فستان",
+        "حوايج"
+      ],
       "micro_import": {
         "statut": "AUTORISE",
         "reference_legale": "Décret 25-170 & LF 2026 (art. 143) — Prêt-à-porter neuf autorisé ANAE",
@@ -169,7 +239,21 @@
     {
       "code_hs": "6403.99.00.00",
       "designation": "Chaussures neuves de ville, sport et détente",
-      "keywords": ["chaussure", "chaussures", "basket", "baskets", "sneakers", "sandale", "botte", "sabot", "soulier", "أحذية", "حذاء", "صباط", "سبادري"],
+      "keywords": [
+        "chaussure",
+        "chaussures",
+        "basket",
+        "baskets",
+        "sneakers",
+        "sandale",
+        "botte",
+        "sabot",
+        "soulier",
+        "أحذية",
+        "حذاء",
+        "صباط",
+        "سبادري"
+      ],
       "micro_import": {
         "statut": "AUTORISE",
         "reference_legale": "Décret 25-170 & LF 2026 (art. 143) — Chaussures neuves admises ANAE",
@@ -200,7 +284,20 @@
     {
       "code_hs": "8708.99.00.00",
       "designation": "Pièces détachées automobiles neuves (filtres, freinage, éclairage, carrosserie)",
-      "keywords": ["piece auto", "pieces auto", "piece detachee", "filtre auto", "plaquette frein", "amortisseur", "phare auto", "retroviseur", "pieces voiture", "قطع غيار السيارات", "بياس", "سيارة"],
+      "keywords": [
+        "piece auto",
+        "pieces auto",
+        "piece detachee",
+        "filtre auto",
+        "plaquette frein",
+        "amortisseur",
+        "phare auto",
+        "retroviseur",
+        "pieces voiture",
+        "قطع غيار السيارات",
+        "بياس",
+        "سيارة"
+      ],
       "micro_import": {
         "statut": "INTERDIT",
         "reference_legale": "Décret 25-170 (Domaine 6) — Exclusion des pièces détachées auto en micro-importation",
@@ -231,7 +328,16 @@
     {
       "code_hs": "8714.10.00.00",
       "designation": "Pièces de rechange pour motos, scooters et cycles",
-      "keywords": ["piece moto", "pieces moto", "scooter", "kit chaine moto", "piston moto", "piece de rechange moto", "قطع غيار دراجات", "موطو"],
+      "keywords": [
+        "piece moto",
+        "pieces moto",
+        "scooter",
+        "kit chaine moto",
+        "piston moto",
+        "piece de rechange moto",
+        "قطع غيار دراجات",
+        "موطو"
+      ],
       "micro_import": {
         "statut": "INTERDIT",
         "reference_legale": "Décret 25-170 (Domaine 6) — Pièces détachées exclues du micro-import",
@@ -260,7 +366,16 @@
     {
       "code_hs": "8483.90.00.00",
       "designation": "Pièces de rechange pour machines industrielles et équipements mécaniques",
-      "keywords": ["piece machine", "pieces machines", "roulement", "courroie", "engrenage", "piece industrielle", "قطع غيار الآلات", "رولمان"],
+      "keywords": [
+        "piece machine",
+        "pieces machines",
+        "roulement",
+        "courroie",
+        "engrenage",
+        "piece industrielle",
+        "قطع غيار الآلات",
+        "رولمان"
+      ],
       "micro_import": {
         "statut": "INTERDIT",
         "reference_legale": "Décret 25-170 (Domaine 6) — Pièces détachées de machines exclues de l'ANAE",
@@ -289,7 +404,18 @@
     {
       "code_hs": "4202.22.00.00",
       "designation": "Sacs à main, sacoches, cartables et petite maroquinerie",
-      "keywords": ["sac a main", "sacs a main", "sacoche", "cartable", "maroquinerie", "portefeuille", "حقيبة يد", "حقائب", "صاك", "محفظة"],
+      "keywords": [
+        "sac a main",
+        "sacs a main",
+        "sacoche",
+        "cartable",
+        "maroquinerie",
+        "portefeuille",
+        "حقيبة يد",
+        "حقائب",
+        "صاك",
+        "محفظة"
+      ],
       "micro_import": {
         "statut": "AUTORISE",
         "reference_legale": "Décret 25-170 & LF 2026 (art. 143) — Maroquinerie neuve autorisée ANAE",
@@ -319,7 +445,19 @@
     {
       "code_hs": "9615.19.00.00",
       "designation": "Accessoires pour cheveux, pinces, barrettes et peignes",
-      "keywords": ["accessoire cheveux", "accessoires cheveux", "pince cheveux", "barrette", "elastique cheveux", "serre-tete", "chouchou", "peigne", "بنسة", "إكسسوارات الشعر", "مشط"],
+      "keywords": [
+        "accessoire cheveux",
+        "accessoires cheveux",
+        "pince cheveux",
+        "barrette",
+        "elastique cheveux",
+        "serre-tete",
+        "chouchou",
+        "peigne",
+        "بنسة",
+        "إكسسوارات الشعر",
+        "مشط"
+      ],
       "micro_import": {
         "statut": "AUTORISE",
         "reference_legale": "Décret 25-170 & LF 2026 (art. 143) — Articles courants éligibles ANAE",
@@ -349,7 +487,20 @@
     {
       "code_hs": "7117.19.00.00",
       "designation": "Bijouterie de fantaisie (acier inoxydable, alliages, sans métaux précieux)",
-      "keywords": ["bijou", "bijoux", "bijouterie", "fantaisie", "bague", "collier", "bracelet", "boucles d oreilles", "إكسسوارات", "حلي", "خاتم", "سلسلة"],
+      "keywords": [
+        "bijou",
+        "bijoux",
+        "bijouterie",
+        "fantaisie",
+        "bague",
+        "collier",
+        "bracelet",
+        "boucles d oreilles",
+        "إكسسوارات",
+        "حلي",
+        "خاتم",
+        "سلسلة"
+      ],
       "micro_import": {
         "statut": "AUTORISE",
         "reference_legale": "Décret 25-170 & LF 2026 (art. 143) — Bijouterie fantaisie non précieuse autorisée ANAE",
@@ -379,7 +530,17 @@
     {
       "code_hs": "3924.10.00.00",
       "designation": "Articles de ménage et ustensiles de cuisine en plastique ou inox (gourdes, thermos, boîtes repas)",
-      "keywords": ["ustensile cuisine", "gourde", "thermos", "lunch box", "boite repas", "passoire", "rape cuisine", "أدوات المطبخ", "ترمس"],
+      "keywords": [
+        "ustensile cuisine",
+        "gourde",
+        "thermos",
+        "lunch box",
+        "boite repas",
+        "passoire",
+        "rape cuisine",
+        "أدوات المطبخ",
+        "ترمس"
+      ],
       "micro_import": {
         "statut": "AUTORISE",
         "reference_legale": "Décret 25-170 & LF 2026 (art. 143) — Articles de maison autorisés ANAE",
@@ -410,7 +571,20 @@
     {
       "code_hs": "6302.21.00.00",
       "designation": "Linge de lit, de table et de toilette neuf",
-      "keywords": ["linge maison", "drap", "draps", "serviette", "couverture", "couette", "taie", "oreiller", "أفرشة", "ملايات", "منشفة", "بطانية"],
+      "keywords": [
+        "linge maison",
+        "drap",
+        "draps",
+        "serviette",
+        "couverture",
+        "couette",
+        "taie",
+        "oreiller",
+        "أفرشة",
+        "ملايات",
+        "منشفة",
+        "بطانية"
+      ],
       "micro_import": {
         "statut": "AUTORISE",
         "reference_legale": "Décret 25-170 & LF 2026 (art. 143) — Linge de maison neuf éligible ANAE",
@@ -440,7 +614,19 @@
     {
       "code_hs": "4820.10.00.00",
       "designation": "Fournitures scolaires et articles de papeterie",
-      "keywords": ["papeterie", "cahier", "stylo", "fourniture scolaire", "bureau", "carnet", "crayon", "تجهيزات مدرسية", "كراس", "قلم", "أدوات مكتبية"],
+      "keywords": [
+        "papeterie",
+        "cahier",
+        "stylo",
+        "fourniture scolaire",
+        "bureau",
+        "carnet",
+        "crayon",
+        "تجهيزات مدرسية",
+        "كراس",
+        "قلم",
+        "أدوات مكتبية"
+      ],
       "micro_import": {
         "statut": "AUTORISE",
         "reference_legale": "Décret 25-170 & LF 2026 (art. 143) — Papeterie autorisée ANAE",
@@ -470,7 +656,14 @@
     {
       "code_hs": "9004.10.00.00",
       "designation": "Lunettes de soleil et montures solaires non médicales",
-      "keywords": ["lunettes de soleil", "lunette de soleil", "lunette soleil", "lunettes solaires", "solaires", "نظارات شمسية"],
+      "keywords": [
+        "lunettes de soleil",
+        "lunette de soleil",
+        "lunette soleil",
+        "lunettes solaires",
+        "solaires",
+        "نظارات شمسية"
+      ],
       "micro_import": {
         "statut": "AUTORISE",
         "reference_legale": "Décret 25-170 & LF 2026 (art. 143) — Lunettes solaires non médicales autorisées ANAE",
@@ -500,7 +693,16 @@
     {
       "code_hs": "9102.11.00.00",
       "designation": "Montres-bracelets classiques à quartz ou mécaniques (sans Bluetooth)",
-      "keywords": ["montre", "montres", "montre classique", "montre quartz", "horloge", "ساعة", "ساعات", "ساعة يد"],
+      "keywords": [
+        "montre",
+        "montres",
+        "montre classique",
+        "montre quartz",
+        "horloge",
+        "ساعة",
+        "ساعات",
+        "ساعة يد"
+      ],
       "micro_import": {
         "statut": "AUTORISE",
         "reference_legale": "Décret 25-170 & LF 2026 (art. 143) — Horlogerie classique non connectée admise ANAE",
@@ -530,7 +732,18 @@
     {
       "code_hs": "3926.90.90.00",
       "designation": "Accessoires passifs pour téléphones (coques, verres trempés, supports)",
-      "keywords": ["coque", "coque telephone", "etui telephone", "verre trempe", "antichoc", "support telephone", "accessoire telephone", "كوفير", "جراب", "واقي شاشة"],
+      "keywords": [
+        "coque",
+        "coque telephone",
+        "etui telephone",
+        "verre trempe",
+        "antichoc",
+        "support telephone",
+        "accessoire telephone",
+        "كوفير",
+        "جراب",
+        "واقي شاشة"
+      ],
       "micro_import": {
         "statut": "AUTORISE",
         "reference_legale": "Décret 25-170 & LF 2026 (art. 143) — Accessoires passifs sans puce radio autorisés ANAE",
@@ -560,7 +773,16 @@
     {
       "code_hs": "8544.42.00.00",
       "designation": "Câbles USB de charge et de données (sans bloc secteur)",
-      "keywords": ["cable", "cables", "cable usb", "type c", "lightning", "adaptateur passif", "كابل", "خيط شحن"],
+      "keywords": [
+        "cable",
+        "cables",
+        "cable usb",
+        "type c",
+        "lightning",
+        "adaptateur passif",
+        "كابل",
+        "خيط شحن"
+      ],
       "micro_import": {
         "statut": "AUTORISE",
         "reference_legale": "Décret 25-170 & LF 2026 (art. 143) — Câbles bas voltage admis ANAE",
@@ -590,7 +812,16 @@
     {
       "code_hs": "4202.12.00.00",
       "designation": "Valises, malles et sacs de voyage neufs",
-      "keywords": ["valise", "bagage", "sac de voyage", "trolley", "sac a dos", "حقيبة سفر", "فاليزة", "كابة"],
+      "keywords": [
+        "valise",
+        "bagage",
+        "sac de voyage",
+        "trolley",
+        "sac a dos",
+        "حقيبة سفر",
+        "فاليزة",
+        "كابة"
+      ],
       "micro_import": {
         "statut": "AUTORISE",
         "reference_legale": "Décret 25-170 & LF 2026 (art. 143) — Bagagerie neuve admise ANAE",
@@ -620,7 +851,18 @@
     {
       "code_hs": "8205.59.00.00",
       "designation": "Outillage à main (tournevis, clés, pinces, coffrets mécaniques)",
-      "keywords": ["outil", "outils", "outillage", "tournevis", "cle plate", "pince bricolage", "marteau", "معدات", "أدوات يدوية", "تورنيفيس"],
+      "keywords": [
+        "outil",
+        "outils",
+        "outillage",
+        "tournevis",
+        "cle plate",
+        "pince bricolage",
+        "marteau",
+        "معدات",
+        "أدوات يدوية",
+        "تورنيفيس"
+      ],
       "micro_import": {
         "statut": "AUTORISE",
         "reference_legale": "Décret 25-170 & LF 2026 (art. 143) — Petit outillage manuel admis ANAE",
@@ -650,7 +892,16 @@
     {
       "code_hs": "9506.91.00.00",
       "designation": "Articles et équipements de sport et de fitness",
-      "keywords": ["sport", "fitness", "elastique sport", "tapis yoga", "gants sport", "sportif", "رياضة", "أدوات رياضية"],
+      "keywords": [
+        "sport",
+        "fitness",
+        "elastique sport",
+        "tapis yoga",
+        "gants sport",
+        "sportif",
+        "رياضة",
+        "أدوات رياضية"
+      ],
       "micro_import": {
         "statut": "AUTORISE",
         "reference_legale": "Décret 25-170 & LF 2026 (art. 143) — Équipements sportifs grand public admis ANAE",
@@ -680,7 +931,14 @@
     {
       "code_hs": "5703.29.00.00",
       "designation": "Tapis, paillassons et revêtements de sol textiles",
-      "keywords": ["tapis", "paillasson", "tapis salon", "descente de lit", "زربية", "تبي"],
+      "keywords": [
+        "tapis",
+        "paillasson",
+        "tapis salon",
+        "descente de lit",
+        "زربية",
+        "تبي"
+      ],
       "micro_import": {
         "statut": "AUTORISE",
         "reference_legale": "Décret 25-170 & LF 2026 (art. 143) — Tapis légers admis ANAE",
@@ -710,7 +968,19 @@
     {
       "code_hs": "8517.13.00.00",
       "designation": "Smartphones et téléphones cellulaires",
-      "keywords": ["smartphone", "smartphones", "telephone", "iphone", "samsung", "xiaomi", "telephone portable", "mobile", "هاتف", "تلفون", "موبايل"],
+      "keywords": [
+        "smartphone",
+        "smartphones",
+        "telephone",
+        "iphone",
+        "samsung",
+        "xiaomi",
+        "telephone portable",
+        "mobile",
+        "هاتف",
+        "تلفون",
+        "موبايل"
+      ],
       "micro_import": {
         "statut": "SOUMIS_A_REGLEMENTATION",
         "reference_legale": "Décret 25-170 & LF 2026 (art. 143) + Réglementation ARPT / IMEI télécoms",
@@ -741,7 +1011,18 @@
     {
       "code_hs": "8517.62.00.00",
       "designation": "Appareils connectés Bluetooth / Wi-Fi (smartwatches, écouteurs sans fil, routeurs)",
-      "keywords": ["montre connectee", "smartwatch", "ecouteurs bluetooth", "airpods", "earbuds", "wifi", "routeur", "ساعة ذكية", "سماعات بلوتوث", "روتور"],
+      "keywords": [
+        "montre connectee",
+        "smartwatch",
+        "ecouteurs bluetooth",
+        "airpods",
+        "earbuds",
+        "wifi",
+        "routeur",
+        "ساعة ذكية",
+        "سماعات بلوتوث",
+        "روتور"
+      ],
       "micro_import": {
         "statut": "SOUMIS_A_REGLEMENTATION",
         "reference_legale": "Décret 25-170 & LF 2026 (art. 143) + Réglementation équipements radio (ARPT)",
@@ -772,7 +1053,15 @@
     {
       "code_hs": "8504.40.00.00",
       "designation": "Chargeurs secteur, alimentations et batteries externes (Powerbanks)",
-      "keywords": ["chargeur", "powerbank", "batterie externe", "adaptateur secteur", "bloc charge", "شاحن", "باور بانك"],
+      "keywords": [
+        "chargeur",
+        "powerbank",
+        "batterie externe",
+        "adaptateur secteur",
+        "bloc charge",
+        "شاحن",
+        "باور بانك"
+      ],
       "micro_import": {
         "statut": "AUTORISE",
         "reference_legale": "Décret 25-170 & LF 2026 (art. 143) — Accessoires électriques conformes CE admis ANAE",
@@ -803,7 +1092,18 @@
     {
       "code_hs": "9503.00.90.00",
       "designation": "Jouets, poupées, jeux de construction et peluches pour enfants",
-      "keywords": ["jouet", "jouets", "peluche", "poupee", "lego", "voiture enfant", "jeux enfant", "ألعاب", "لعبة", "ألعاب أطفال"],
+      "keywords": [
+        "jouet",
+        "jouets",
+        "peluche",
+        "poupee",
+        "lego",
+        "voiture enfant",
+        "jeux enfant",
+        "ألعاب",
+        "لعبة",
+        "ألعاب أطفال"
+      ],
       "micro_import": {
         "statut": "AUTORISE",
         "reference_legale": "Décret 25-170 & LF 2026 (art. 143) — Jouets neufs conformes admis ANAE",
@@ -834,7 +1134,19 @@
     {
       "code_hs": "2106.90.90.00",
       "designation": "Compléments alimentaires, vitamines et protéines sportives",
-      "keywords": ["complement alimentaire", "complements alimentaires", "vitamine", "vitamines", "proteine", "whey", "collagene", "omega", "مكملات غذائية", "فيتامينات", "بروتين"],
+      "keywords": [
+        "complement alimentaire",
+        "complements alimentaires",
+        "vitamine",
+        "vitamines",
+        "proteine",
+        "whey",
+        "collagene",
+        "omega",
+        "مكملات غذائية",
+        "فيتامينات",
+        "بروتين"
+      ],
       "micro_import": {
         "statut": "SOUMIS_A_REGLEMENTATION",
         "reference_legale": "Décret 25-170 & LF 2026 (art. 143) + Contrôle sanitaire DLUO > 50 %",
@@ -865,7 +1177,18 @@
     {
       "code_hs": "8516.79.00.00",
       "designation": "Petit électroménager de cuisine (mixeurs, blenders, bouilloires, cafetières, airfryers)",
-      "keywords": ["electromenager", "blender", "mixeur", "bouilloire", "cafetiere", "friteuse", "airfryer", "كهرومنزلية", "خلاط", "غلاية"],
+      "keywords": [
+        "electromenager",
+        "blender",
+        "mixeur",
+        "bouilloire",
+        "cafetiere",
+        "friteuse",
+        "airfryer",
+        "كهرومنزلية",
+        "خلاط",
+        "غلاية"
+      ],
       "micro_import": {
         "statut": "AUTORISE",
         "reference_legale": "Décret 25-170 & LF 2026 (art. 143) — Petit électroménager admissible ANAE",
@@ -896,7 +1219,18 @@
     {
       "code_hs": "9018.90.00.00",
       "designation": "Dispositifs et appareils médicaux (tensiomètres, glucomètres, oxymètres)",
-      "keywords": ["medical", "tensiometre", "glucometre", "oxymetre", "thermometre medical", "stethoscope", "materiel medical", "طبي", "جهاز قياس الضغط", "جهاز السكري"],
+      "keywords": [
+        "medical",
+        "tensiometre",
+        "glucometre",
+        "oxymetre",
+        "thermometre medical",
+        "stethoscope",
+        "materiel medical",
+        "طبي",
+        "جهاز قياس الضغط",
+        "جهاز السكري"
+      ],
       "micro_import": {
         "statut": "INTERDIT",
         "reference_legale": "Décret 25-170 (Domaine 3) — Dispositifs médicaux réservés aux opérateurs agréés MIPH",
@@ -926,7 +1260,20 @@
     {
       "code_hs": "1806.90.00.00",
       "designation": "Produits alimentaires secs emballés (chocolat, café, thé, confiseries)",
-      "keywords": ["alimentaire", "chocolat", "cafe", "confiserie", "epice", "the", "biscuit", "produit alimentaire", "مواد غذائية", "شوكولاتة", "قهوة", "شاي"],
+      "keywords": [
+        "alimentaire",
+        "chocolat",
+        "cafe",
+        "confiserie",
+        "epice",
+        "the",
+        "biscuit",
+        "produit alimentaire",
+        "مواد غذائية",
+        "شوكولاتة",
+        "قهوة",
+        "شاي"
+      ],
       "micro_import": {
         "statut": "SOUMIS_A_REGLEMENTATION",
         "reference_legale": "Décret 25-170 & LF 2026 (art. 143) + Contrôle sanitaire/DLUO > 50 %",
@@ -957,7 +1304,18 @@
     {
       "code_hs": "8539.52.00.00",
       "designation": "Lampes LED, ampoules et luminaires d'intérieur",
-      "keywords": ["led", "lampe", "ampoule", "eclairage", "spot", "ruban led", "projecteur", "مصباح", "إنارة", "ليد"],
+      "keywords": [
+        "led",
+        "lampe",
+        "ampoule",
+        "eclairage",
+        "spot",
+        "ruban led",
+        "projecteur",
+        "مصباح",
+        "إنارة",
+        "ليد"
+      ],
       "micro_import": {
         "statut": "AUTORISE",
         "reference_legale": "Décret 25-170 & LF 2026 (art. 143) — Éclairage LED grand public admis ANAE",
@@ -988,7 +1346,15 @@
     {
       "code_hs": "8806.21.00.00",
       "designation": "Drones civils et aéronefs télépilotés (avec ou sans caméra)",
-      "keywords": ["drone", "drones", "quadricoptere", "dji", "camera volante", "طائرة بدون طيار", "درون"],
+      "keywords": [
+        "drone",
+        "drones",
+        "quadricoptere",
+        "dji",
+        "camera volante",
+        "طائرة بدون طيار",
+        "درون"
+      ],
       "micro_import": {
         "statut": "INTERDIT",
         "reference_legale": "Décret 25-170 (Domaine 1) + Interdiction sécuritaire MDN / Intérieur",
@@ -1016,7 +1382,17 @@
     {
       "code_hs": "6309.00.00.00",
       "designation": "Vêtements usagés et articles de friperie",
-      "keywords": ["friperie", "chiffon", "vetements usages", "vetement occasion", "seconde main", "balat", "شيفون", "بالات", "ملابس مستعملة"],
+      "keywords": [
+        "friperie",
+        "chiffon",
+        "vetements usages",
+        "vetement occasion",
+        "seconde main",
+        "balat",
+        "شيفون",
+        "بالات",
+        "ملابس مستعملة"
+      ],
       "micro_import": {
         "statut": "INTERDIT",
         "reference_legale": "Décret 25-170 (Domaine 6) — Articles neufs uniquement + interdiction friperie",
@@ -1043,7 +1419,22 @@
     {
       "code_hs": "9999.00.01.00",
       "designation": "Marchandises contrefaites ou répliques non autorisées de marques",
-      "keywords": ["contrefacon", "contrefait", "produit contrefait", "contrefacon marque", "replique marque", "fausse marque", "imitation marque", "copie marque", "fake", "1:1", "aaa", "تقليد ماركة", "سلعة مقلدة", "مزور"],
+      "keywords": [
+        "contrefacon",
+        "contrefait",
+        "produit contrefait",
+        "contrefacon marque",
+        "replique marque",
+        "fausse marque",
+        "imitation marque",
+        "copie marque",
+        "fake",
+        "1:1",
+        "aaa",
+        "تقليد ماركة",
+        "سلعة مقلدة",
+        "مزور"
+      ],
       "micro_import": {
         "statut": "INTERDIT",
         "reference_legale": "Décret 25-170 (Domaine 6) — Zéro tolérance contrefaçon",
@@ -1070,7 +1461,15 @@
     {
       "code_hs": "8525.89.90.00",
       "designation": "Matériel de surveillance dissimulé (caméras/micros espions, objets piégés)",
-      "keywords": ["camera espion", "micro espion", "stylo camera", "lunette camera", "traceur gps cache", "كاميرا تجسس", "ميكرو تجسس"],
+      "keywords": [
+        "camera espion",
+        "micro espion",
+        "stylo camera",
+        "lunette camera",
+        "traceur gps cache",
+        "كاميرا تجسس",
+        "ميكرو تجسس"
+      ],
       "micro_import": {
         "statut": "INTERDIT",
         "reference_legale": "Décret 25-170 (Domaine 2) + Décret 09-410 — Équipements sensibles prohibés",
@@ -1097,7 +1496,16 @@
     {
       "code_hs": "8517.69.10.00",
       "designation": "Talkies-walkies, émetteurs-récepteurs radio et brouilleurs d'ondes",
-      "keywords": ["talkie walkie", "talkie-walkie", "radio emetteur", "baofeng", "brouilleur", "جهاز لاسلكي", "طوكي والكي", "تشويش"],
+      "keywords": [
+        "talkie walkie",
+        "talkie-walkie",
+        "radio emetteur",
+        "baofeng",
+        "brouilleur",
+        "جهاز لاسلكي",
+        "طوكي والكي",
+        "تشويش"
+      ],
       "micro_import": {
         "statut": "INTERDIT",
         "reference_legale": "Décret 25-170 (Domaine 2) — Équipements radio sensibles interdits",
@@ -1124,7 +1532,17 @@
     {
       "code_hs": "8543.70.90.00",
       "designation": "Cigarettes électroniques, puffs jetables et e-liquides",
-      "keywords": ["cigarette electronique", "vape", "puff", "e-liquide", "eliquide", "chicha electronique", "فيب", "سيجارة إلكترونية", "شيشة إلكترونية"],
+      "keywords": [
+        "cigarette electronique",
+        "vape",
+        "puff",
+        "e-liquide",
+        "eliquide",
+        "chicha electronique",
+        "فيب",
+        "سيجارة إلكترونية",
+        "شيشة إلكترونية"
+      ],
       "micro_import": {
         "statut": "INTERDIT",
         "reference_legale": "Décret 25-170 (Domaine 6) + Interdiction de commercialisation vapotage",
@@ -1151,7 +1569,24 @@
     {
       "code_hs": "9304.00.00.00",
       "designation": "Armes blanches, tasers, sprays d'autodéfense et répliques airsoft",
-      "keywords": ["taser", "bombe lacrymogene", "spray poivre", "couteau tactique", "arme blanche", "matraque", "pistolet airsoft", "batte baseball", "batte de baseball", "battes de baseball", "poing americain", "صاعق", "سلاح أبيض", "عصا بيسبول", "عصي البيسبول", "غاز مسيل للدموع"],
+      "keywords": [
+        "taser",
+        "bombe lacrymogene",
+        "spray poivre",
+        "couteau tactique",
+        "arme blanche",
+        "matraque",
+        "pistolet airsoft",
+        "batte baseball",
+        "batte de baseball",
+        "battes de baseball",
+        "poing americain",
+        "صاعق",
+        "سلاح أبيض",
+        "عصا بيسبول",
+        "عصي البيسبول",
+        "غاز مسيل للدموع"
+      ],
       "micro_import": {
         "statut": "INTERDIT",
         "reference_legale": "Décret 25-170 (Domaine 1 & 6) + Code pénal / Armes prohibées",
@@ -1178,7 +1613,17 @@
     {
       "code_hs": "3004.90.00.00",
       "designation": "Médicaments et spécialités pharmaceutiques",
-      "keywords": ["medicament", "medicaments", "pharmaceutique", "pilule", "antibiotique", "pommade medicale", "أدوية", "دواء", "صيدلاني"],
+      "keywords": [
+        "medicament",
+        "medicaments",
+        "pharmaceutique",
+        "pilule",
+        "antibiotique",
+        "pommade medicale",
+        "أدوية",
+        "دواء",
+        "صيدلاني"
+      ],
       "micro_import": {
         "statut": "INTERDIT",
         "reference_legale": "Décret 25-170 (Domaine 3) — Médicaments exclus de la micro-importation",
@@ -1207,7 +1652,18 @@
     {
       "code_hs": "1515.90.90.00",
       "designation": "Beurre de karité, huiles végétales et corps gras cosmétiques bruts (argan, ricin, coco)",
-      "keywords": ["beurre de karite", "karite", "huile vegetale", "huile argan", "huile ricin", "huile coco", "huile cosmetique", "زبدة الشيا", "زيت الأركان", "زيت الخروع"],
+      "keywords": [
+        "beurre de karite",
+        "karite",
+        "huile vegetale",
+        "huile argan",
+        "huile ricin",
+        "huile coco",
+        "huile cosmetique",
+        "زبدة الشيا",
+        "زيت الأركان",
+        "زيت الخروع"
+      ],
       "micro_import": {
         "statut": "AUTORISE",
         "reference_legale": "Décret 25-170 (art. 6 & 9) & LF 2026 (art. 143) — Soins cosmétiques naturels conditionnés admis ANAE",
@@ -1238,7 +1694,17 @@
     {
       "code_hs": "3926.90.20.00",
       "designation": "Faux ongles, capsules, tips et accessoires de pose d'ongles",
-      "keywords": ["faux ongles", "faux ongle", "capsules ongles", "capsule ongle", "press on nails", "tips ongles", "ongles artificiels", "أظافر اصطناعية", "تركيب الأظافر"],
+      "keywords": [
+        "faux ongles",
+        "faux ongle",
+        "capsules ongles",
+        "capsule ongle",
+        "press on nails",
+        "tips ongles",
+        "ongles artificiels",
+        "أظافر اصطناعية",
+        "تركيب الأظافر"
+      ],
       "micro_import": {
         "statut": "AUTORISE",
         "reference_legale": "Décret 25-170 & LF 2026 (art. 143) — Accessoires esthétiques admis ANAE",
@@ -1270,7 +1736,20 @@
     {
       "code_hs": "3304.30.00.00",
       "designation": "Vernis à ongles, gels UV, dissolvants et kits manucure / pédicure",
-      "keywords": ["vernis", "vernis a ongles", "gel uv", "semi permanent", "manucure", "kit manucure", "pedicure", "dissolvant", "base coat", "top coat", "طلاء الأظافر", "مانيكور"],
+      "keywords": [
+        "vernis",
+        "vernis a ongles",
+        "gel uv",
+        "semi permanent",
+        "manucure",
+        "kit manucure",
+        "pedicure",
+        "dissolvant",
+        "base coat",
+        "top coat",
+        "طلاء الأظافر",
+        "مانيكور"
+      ],
       "micro_import": {
         "statut": "AUTORISE",
         "reference_legale": "Décret 25-170 (art. 6 & 9) & LF 2026 (art. 143) — Cosmétiques ongles grand public admis ANAE",
@@ -1301,7 +1780,19 @@
     {
       "code_hs": "3305.10.00.00",
       "designation": "Shampoings, après-shampoings, masques et huiles capillaires",
-      "keywords": ["shampoing", "shampooing", "apres shampoing", "masque cheveux", "soin cheveux", "keratine", "lotion capillaire", "شامبو", "بلسم", "ماسك شعر", "كيراتين"],
+      "keywords": [
+        "shampoing",
+        "shampooing",
+        "apres shampoing",
+        "masque cheveux",
+        "soin cheveux",
+        "keratine",
+        "lotion capillaire",
+        "شامبو",
+        "بلسم",
+        "ماسك شعر",
+        "كيراتين"
+      ],
       "micro_import": {
         "statut": "AUTORISE",
         "reference_legale": "Décret 25-170 (art. 6 & 9) & LF 2026 (art. 143) — Produits capillaires grand public admis ANAE",
@@ -1332,7 +1823,16 @@
     {
       "code_hs": "3401.11.00.00",
       "designation": "Savons de toilette, pains dermatologiques et gels douche",
-      "keywords": ["savon", "savons", "savon toilette", "gel douche", "savon liquide", "savon noir", "صابون", "سائل الاستحمام"],
+      "keywords": [
+        "savon",
+        "savons",
+        "savon toilette",
+        "gel douche",
+        "savon liquide",
+        "savon noir",
+        "صابون",
+        "سائل الاستحمام"
+      ],
       "micro_import": {
         "statut": "AUTORISE",
         "reference_legale": "Décret 25-170 & LF 2026 (art. 143) — Savons d'hygiène admis ANAE",
@@ -1363,7 +1863,18 @@
     {
       "code_hs": "9616.10.00.00",
       "designation": "Atomiseurs, flacons vides de parfum et vaporisateurs rechargeables",
-      "keywords": ["atomiseur", "atomiseurs", "flacon vide", "flacons vides", "vaporisateur", "bouteille vide", "spray vide", "flaconnage", "بخاخ فارغ", "قارورة عطر فارغة"],
+      "keywords": [
+        "atomiseur",
+        "atomiseurs",
+        "flacon vide",
+        "flacons vides",
+        "vaporisateur",
+        "bouteille vide",
+        "spray vide",
+        "flaconnage",
+        "بخاخ فارغ",
+        "قارورة عطر فارغة"
+      ],
       "micro_import": {
         "statut": "AUTORISE",
         "reference_legale": "Décret 25-170 & LF 2026 (art. 143) — Flaconnage vide admis ANAE",
@@ -1393,7 +1904,16 @@
     {
       "code_hs": "9603.30.00.00",
       "designation": "Pinceaux de maquillage, éponges beauty blender et houppettes",
-      "keywords": ["pinceau maquillage", "pinceaux", "eponge maquillage", "beauty blender", "houppette", "brosse visage", "فرشاة مكياج", "إسفنجة مكياج"],
+      "keywords": [
+        "pinceau maquillage",
+        "pinceaux",
+        "eponge maquillage",
+        "beauty blender",
+        "houppette",
+        "brosse visage",
+        "فرشاة مكياج",
+        "إسفنجة مكياج"
+      ],
       "micro_import": {
         "statut": "AUTORISE",
         "reference_legale": "Décret 25-170 & LF 2026 (art. 143) — Accessoires de maquillage admis ANAE",
@@ -1423,7 +1943,16 @@
     {
       "code_hs": "6704.11.00.00",
       "designation": "Perruques complètes, postiches et extensions de cheveux",
-      "keywords": ["perruque", "perruques", "postiche", "extension cheveux", "extensions capillaires", "meche cheveux", "باروكة", "وصلات شعر"],
+      "keywords": [
+        "perruque",
+        "perruques",
+        "postiche",
+        "extension cheveux",
+        "extensions capillaires",
+        "meche cheveux",
+        "باروكة",
+        "وصلات شعر"
+      ],
       "micro_import": {
         "statut": "AUTORISE",
         "reference_legale": "Décret 25-170 & LF 2026 (art. 143) — Articles capillaires admis ANAE",
@@ -1453,7 +1982,18 @@
     {
       "code_hs": "8516.32.00.00",
       "designation": "Lisseurs cheveux, fers à lisser vapeur, boucleurs et brosses soufflantes",
-      "keywords": ["lisseur", "fer a lisser", "lisseur vapeur", "boucleur", "brosse soufflante", "seche cheveux", "fer a boucler", "مكواة شعر", "ليسور", "مجفف شعر"],
+      "keywords": [
+        "lisseur",
+        "fer a lisser",
+        "lisseur vapeur",
+        "boucleur",
+        "brosse soufflante",
+        "seche cheveux",
+        "fer a boucler",
+        "مكواة شعر",
+        "ليسور",
+        "مجفف شعر"
+      ],
       "micro_import": {
         "statut": "AUTORISE",
         "reference_legale": "Décret 25-170 & LF 2026 (art. 143) — Appareils de coiffure admis ANAE",
@@ -1484,7 +2024,15 @@
     {
       "code_hs": "4202.92.00.00",
       "designation": "Trousses de maquillage, vanity cases et pochettes beauté",
-      "keywords": ["trousse maquillage", "trousse", "vanity", "pochette maquillage", "organiseur maquillage", "حقيبة مكياج", "تروس"],
+      "keywords": [
+        "trousse maquillage",
+        "trousse",
+        "vanity",
+        "pochette maquillage",
+        "organiseur maquillage",
+        "حقيبة مكياج",
+        "تروس"
+      ],
       "micro_import": {
         "statut": "AUTORISE",
         "reference_legale": "Décret 25-170 & LF 2026 (art. 143) — Trousses neuves admises ANAE",
@@ -1514,7 +2062,18 @@
     {
       "code_hs": "6208.92.00.00",
       "designation": "Lingerie féminine, sous-vêtements et pyjamas neufs",
-      "keywords": ["lingerie", "sous vetement", "sous-vetement", "culotte", "soutien gorge", "pyjama", "nuisette", "ملابس داخلية", "بيجامة", "لانجري"],
+      "keywords": [
+        "lingerie",
+        "sous vetement",
+        "sous-vetement",
+        "culotte",
+        "soutien gorge",
+        "pyjama",
+        "nuisette",
+        "ملابس داخلية",
+        "بيجامة",
+        "لانجري"
+      ],
       "micro_import": {
         "statut": "AUTORISE",
         "reference_legale": "Décret 25-170 & LF 2026 (art. 143) — Lingerie neuve admise ANAE",
@@ -1544,7 +2103,17 @@
     {
       "code_hs": "6214.30.00.00",
       "designation": "Hijabs, foulards, châles et écharpes neufs",
-      "keywords": ["hijab", "foulard", "chale", "echarpe", "khimar", "حجاب", "فولار", "شال", "خمار"],
+      "keywords": [
+        "hijab",
+        "foulard",
+        "chale",
+        "echarpe",
+        "khimar",
+        "حجاب",
+        "فولار",
+        "شال",
+        "خمار"
+      ],
       "micro_import": {
         "statut": "AUTORISE",
         "reference_legale": "Décret 25-170 & LF 2026 (art. 143) — Foulards et hijabs neufs admis ANAE",
@@ -1574,7 +2143,15 @@
     {
       "code_hs": "6115.95.00.00",
       "designation": "Chaussettes, socquettes et collants neufs",
-      "keywords": ["chaussette", "chaussettes", "socquette", "collant", "bas", "تقاشر", "جوارب"],
+      "keywords": [
+        "chaussette",
+        "chaussettes",
+        "socquette",
+        "collant",
+        "bas",
+        "تقاشر",
+        "جوارب"
+      ],
       "micro_import": {
         "statut": "AUTORISE",
         "reference_legale": "Décret 25-170 & LF 2026 (art. 143) — Bonneterie neuve admise ANAE",
@@ -1604,7 +2181,16 @@
     {
       "code_hs": "6505.00.00.00",
       "designation": "Casquettes, chapeaux, bonnets et ceintures",
-      "keywords": ["casquette", "chapeau", "bonnet", "ceinture", "bob", "كاسكيت", "قبعة", "حزام"],
+      "keywords": [
+        "casquette",
+        "chapeau",
+        "bonnet",
+        "ceinture",
+        "bob",
+        "كاسكيت",
+        "قبعة",
+        "حزام"
+      ],
       "micro_import": {
         "statut": "AUTORISE",
         "reference_legale": "Décret 25-170 & LF 2026 (art. 143) — Coiffures et ceintures neuves admises ANAE",
@@ -1634,7 +2220,18 @@
     {
       "code_hs": "7615.10.00.00",
       "designation": "Poêles, casseroles, marmites et batteries de cuisine (aluminium, inox, fonte)",
-      "keywords": ["poele", "poeles", "casserole", "casseroles", "marmite", "cocotte", "batterie cuisine", "مقلاة", "كاسرونة", "طنجرة"],
+      "keywords": [
+        "poele",
+        "poeles",
+        "casserole",
+        "casseroles",
+        "marmite",
+        "cocotte",
+        "batterie cuisine",
+        "مقلاة",
+        "كاسرونة",
+        "طنجرة"
+      ],
       "micro_import": {
         "statut": "AUTORISE",
         "reference_legale": "Décret 25-170 & LF 2026 (art. 143) — Articles de cuisson admis ANAE",
@@ -1664,7 +2261,16 @@
     {
       "code_hs": "8215.99.00.00",
       "designation": "Couverts de table et couteaux de cuisine domestiques (hors couteaux tactiques)",
-      "keywords": ["couverts", "cuillere", "fourchette", "couteau cuisine", "menagere", "ملاعق", "شوكات", "سكاكين مطبخ"],
+      "keywords": [
+        "couverts",
+        "cuillere",
+        "fourchette",
+        "couteau cuisine",
+        "menagere",
+        "ملاعق",
+        "شوكات",
+        "سكاكين مطبخ"
+      ],
       "micro_import": {
         "statut": "AUTORISE",
         "reference_legale": "Décret 25-170 & LF 2026 (art. 143) — Couverts de table admis ANAE",
@@ -1694,7 +2300,21 @@
     {
       "code_hs": "6911.10.00.00",
       "designation": "Vaisselle en porcelaine, céramique et verrerie de table (assiettes, bols, tasses)",
-      "keywords": ["vaisselle", "assiette", "tasse", "mug", "bol", "porcelaine", "ceramique", "verrerie", "service table", "أواني", "صحون", "فناجين", "أكواب"],
+      "keywords": [
+        "vaisselle",
+        "assiette",
+        "tasse",
+        "mug",
+        "bol",
+        "porcelaine",
+        "ceramique",
+        "verrerie",
+        "service table",
+        "أواني",
+        "صحون",
+        "فناجين",
+        "أكواب"
+      ],
       "micro_import": {
         "statut": "AUTORISE",
         "reference_legale": "Décret 25-170 & LF 2026 (art. 143) — Vaisselle de table admise ANAE",
@@ -1724,7 +2344,16 @@
     {
       "code_hs": "3924.10.10.00",
       "designation": "Accessoires en silicone pour cuisine (protège-manches, moules, spatules, tapis cuisson)",
-      "keywords": ["silicone cuisine", "protege manche", "manchon silicone", "moule silicone", "spatule silicone", "tapis cuisson", "سيليكون مطبخ", "قوالب سيليكون"],
+      "keywords": [
+        "silicone cuisine",
+        "protege manche",
+        "manchon silicone",
+        "moule silicone",
+        "spatule silicone",
+        "tapis cuisson",
+        "سيليكون مطبخ",
+        "قوالب سيليكون"
+      ],
       "micro_import": {
         "statut": "AUTORISE",
         "reference_legale": "Décret 25-170 & LF 2026 (art. 143) — Accessoires cuisine silicone admis ANAE",
@@ -1754,7 +2383,15 @@
     {
       "code_hs": "3924.90.00.00",
       "designation": "Boîtes de rangement, paniers et organiseurs maison",
-      "keywords": ["boite rangement", "organiseur", "panier rangement", "rangement maison", "rangement frigo", "علبة تخزين", "منظم"],
+      "keywords": [
+        "boite rangement",
+        "organiseur",
+        "panier rangement",
+        "rangement maison",
+        "rangement frigo",
+        "علبة تخزين",
+        "منظم"
+      ],
       "micro_import": {
         "statut": "AUTORISE",
         "reference_legale": "Décret 25-170 & LF 2026 (art. 143) — Articles de rangement admis ANAE",
@@ -1784,7 +2421,17 @@
     {
       "code_hs": "3406.00.00.00",
       "designation": "Bougies parfumées, cires décoratives et encens (bakhoor)",
-      "keywords": ["bougie", "bougies", "bougie parfumee", "encens", "bakhoor", "fondant parfume", "شموع", "شمعة", "بخور"],
+      "keywords": [
+        "bougie",
+        "bougies",
+        "bougie parfumee",
+        "encens",
+        "bakhoor",
+        "fondant parfume",
+        "شموع",
+        "شمعة",
+        "بخور"
+      ],
       "micro_import": {
         "statut": "AUTORISE",
         "reference_legale": "Décret 25-170 & LF 2026 (art. 143) — Bougies et encens finis admis ANAE",
@@ -1814,7 +2461,16 @@
     {
       "code_hs": "7009.92.00.00",
       "designation": "Miroirs décoratifs, miroirs maquillage LED et cadres photo",
-      "keywords": ["miroir", "miroirs", "miroir maquillage", "miroir led", "cadre photo", "مرآة", "مرايا", "إطار صور"],
+      "keywords": [
+        "miroir",
+        "miroirs",
+        "miroir maquillage",
+        "miroir led",
+        "cadre photo",
+        "مرآة",
+        "مرايا",
+        "إطار صور"
+      ],
       "micro_import": {
         "statut": "AUTORISE",
         "reference_legale": "Décret 25-170 & LF 2026 (art. 143) — Miroirs et cadres admis ANAE",
@@ -1844,7 +2500,17 @@
     {
       "code_hs": "6303.92.00.00",
       "designation": "Rideaux, voilages et textiles d'ameublement",
-      "keywords": ["rideau", "rideaux", "voilage", "voilages", "textile maison", "tenture", "ستائر", "ستار", "ريدوات"],
+      "keywords": [
+        "rideau",
+        "rideaux",
+        "voilage",
+        "voilages",
+        "textile maison",
+        "tenture",
+        "ستائر",
+        "ستار",
+        "ريدوات"
+      ],
       "micro_import": {
         "statut": "AUTORISE",
         "reference_legale": "Décret 25-170 & LF 2026 (art. 143) — Rideaux neufs admis ANAE",
@@ -1874,7 +2540,16 @@
     {
       "code_hs": "6702.10.00.00",
       "designation": "Fleurs, bouquets et plantes artificielles décoratives",
-      "keywords": ["fleur artificielle", "fleurs artificielles", "plante artificielle", "fausses plantes", "fausse plante", "decoration florale", "ورود اصطناعية", "نباتات اصطناعية"],
+      "keywords": [
+        "fleur artificielle",
+        "fleurs artificielles",
+        "plante artificielle",
+        "fausses plantes",
+        "fausse plante",
+        "decoration florale",
+        "ورود اصطناعية",
+        "نباتات اصطناعية"
+      ],
       "micro_import": {
         "statut": "AUTORISE",
         "reference_legale": "Décret 25-170 & LF 2026 (art. 143) — Décoration artificielle admise ANAE",
@@ -1904,7 +2579,15 @@
     {
       "code_hs": "8518.30.00.00",
       "designation": "Casques audio et écouteurs filaires (jack 3,5 mm / USB-C, sans Bluetooth)",
-      "keywords": ["casque audio", "ecouteurs filaires", "casque filaire", "kit pieton", "casque gaming filaire", "سماعات سلكية", "كاسك"],
+      "keywords": [
+        "casque audio",
+        "ecouteurs filaires",
+        "casque filaire",
+        "kit pieton",
+        "casque gaming filaire",
+        "سماعات سلكية",
+        "كاسك"
+      ],
       "micro_import": {
         "statut": "AUTORISE",
         "reference_legale": "Décret 25-170 & LF 2026 (art. 143) — Audio filaire sans puce radio admis ANAE",
@@ -1934,7 +2617,17 @@
     {
       "code_hs": "8471.60.11.00",
       "designation": "Claviers, souris, tapis de souris et webcams PC filaires",
-      "keywords": ["clavier", "souris", "clavier souris", "souris gamer", "clavier mecanique", "tapis souris", "webcam", "لوحة مفاتيح", "فأرة كمبيوتر"],
+      "keywords": [
+        "clavier",
+        "souris",
+        "clavier souris",
+        "souris gamer",
+        "clavier mecanique",
+        "tapis souris",
+        "webcam",
+        "لوحة مفاتيح",
+        "فأرة كمبيوتر"
+      ],
       "micro_import": {
         "statut": "AUTORISE",
         "reference_legale": "Décret 25-170 & LF 2026 (art. 143) — Périphériques PC filaires admis ANAE",
@@ -1965,7 +2658,16 @@
     {
       "code_hs": "8471.30.91.10",
       "designation": "Tablettes tactiles et liseuses électroniques",
-      "keywords": ["tablette", "tablettes", "tablette tactile", "ipad", "tablette android", "liseuse", "تابليت", "لوحة إلكترونية"],
+      "keywords": [
+        "tablette",
+        "tablettes",
+        "tablette tactile",
+        "ipad",
+        "tablette android",
+        "liseuse",
+        "تابليت",
+        "لوحة إلكترونية"
+      ],
       "micro_import": {
         "statut": "SOUMIS_A_REGLEMENTATION",
         "reference_legale": "Décret 25-170 & LF 2026 (art. 143) + Réglementation ARPT (Wi-Fi / SIM)",
@@ -1996,7 +2698,17 @@
     {
       "code_hs": "8471.30.00.00",
       "designation": "Ordinateurs portables (PC laptops, ultrabooks)",
-      "keywords": ["ordinateur portable", "ordinateur", "pc portable", "laptop", "macbook", "ultrabook", "حاسوب محمول", "لاب توب", "كمبيوتر"],
+      "keywords": [
+        "ordinateur portable",
+        "ordinateur",
+        "pc portable",
+        "laptop",
+        "macbook",
+        "ultrabook",
+        "حاسوب محمول",
+        "لاب توب",
+        "كمبيوتر"
+      ],
       "micro_import": {
         "statut": "SOUMIS_A_REGLEMENTATION",
         "reference_legale": "Décret 25-170 & LF 2026 (art. 143) + Contrôle ARPT / plafond 1 800 000 DA",
@@ -2027,7 +2739,17 @@
     {
       "code_hs": "8528.52.00.00",
       "designation": "Écrans et moniteurs informatiques (PC, gaming, bureau)",
-      "keywords": ["ecran", "ecrans", "ecran pc", "moniteur", "moniteur pc", "ecran ordinateur", "ecran gaming", "شاشة كمبيوتر", "شاشة"],
+      "keywords": [
+        "ecran",
+        "ecrans",
+        "ecran pc",
+        "moniteur",
+        "moniteur pc",
+        "ecran ordinateur",
+        "ecran gaming",
+        "شاشة كمبيوتر",
+        "شاشة"
+      ],
       "micro_import": {
         "statut": "AUTORISE",
         "reference_legale": "Décret 25-170 & LF 2026 (art. 143) — Moniteurs PC neufs admis ANAE",
@@ -2057,7 +2779,16 @@
     {
       "code_hs": "8518.22.00.00",
       "designation": "Enceintes Bluetooth et haut-parleurs portables sans fil",
-      "keywords": ["enceinte", "enceinte bluetooth", "haut parleur", "baffle", "baffle bluetooth", "speaker", "مكبر صوت", "سماعة بلوتوث"],
+      "keywords": [
+        "enceinte",
+        "enceinte bluetooth",
+        "haut parleur",
+        "baffle",
+        "baffle bluetooth",
+        "speaker",
+        "مكبر صوت",
+        "سماعة بلوتوث"
+      ],
       "micro_import": {
         "statut": "SOUMIS_A_REGLEMENTATION",
         "reference_legale": "Décret 25-170 & LF 2026 (art. 143) + Réglementation radio ARPT",
@@ -2087,7 +2818,15 @@
     {
       "code_hs": "8414.51.10.00",
       "designation": "Ventilateurs portables USB, mini-ventilateurs et ventilateurs domestiques",
-      "keywords": ["ventilateur", "ventilateurs", "mini ventilateur", "ventilateur usb", "ventilateur portable", "مروحة", "فونتيلاتور"],
+      "keywords": [
+        "ventilateur",
+        "ventilateurs",
+        "mini ventilateur",
+        "ventilateur usb",
+        "ventilateur portable",
+        "مروحة",
+        "فونتيلاتور"
+      ],
       "micro_import": {
         "statut": "AUTORISE",
         "reference_legale": "Décret 25-170 & LF 2026 (art. 143) — Ventilateurs domestiques/USB admis ANAE",
@@ -2117,7 +2856,15 @@
     {
       "code_hs": "8507.60.90.00",
       "designation": "Batteries d'ordinateurs portables et accumulateurs lithium-ion",
-      "keywords": ["batterie pc", "batterie ordinateur", "batterie laptop", "accumulateur lithium", "batterie lithium", "بطارية لاب توب", "بطارية ليثيوم"],
+      "keywords": [
+        "batterie pc",
+        "batterie ordinateur",
+        "batterie laptop",
+        "accumulateur lithium",
+        "batterie lithium",
+        "بطارية لاب توب",
+        "بطارية ليثيوم"
+      ],
       "micro_import": {
         "statut": "SOUMIS_A_REGLEMENTATION",
         "reference_legale": "Décret 25-170 & LF 2026 (art. 143) + Réglementation IATA transport aérien Li-ion",
@@ -2147,7 +2894,15 @@
     {
       "code_hs": "4202.12.10.00",
       "designation": "Housses, sacoches et sacs à dos pour PC portable",
-      "keywords": ["housse pc", "sacoche pc", "sac ordinateur", "housse ordinateur", "sac a dos pc", "حقيبة كمبيوتر", "جراب لاب توب"],
+      "keywords": [
+        "housse pc",
+        "sacoche pc",
+        "sac ordinateur",
+        "housse ordinateur",
+        "sac a dos pc",
+        "حقيبة كمبيوتر",
+        "جراب لاب توب"
+      ],
       "micro_import": {
         "statut": "AUTORISE",
         "reference_legale": "Décret 25-170 & LF 2026 (art. 143) — Bagagerie informatique admise ANAE",
@@ -2177,7 +2932,17 @@
     {
       "code_hs": "8523.51.00.00",
       "designation": "Clés USB, cartes mémoire SD/microSD et disques SSD externes",
-      "keywords": ["cle usb", "flash disque", "carte memoire", "sd card", "micro sd", "disque ssd", "ssd externe", "فلاش ديسك", "بطاقة ذاكرة"],
+      "keywords": [
+        "cle usb",
+        "flash disque",
+        "carte memoire",
+        "sd card",
+        "micro sd",
+        "disque ssd",
+        "ssd externe",
+        "فلاش ديسك",
+        "بطاقة ذاكرة"
+      ],
       "micro_import": {
         "statut": "AUTORISE",
         "reference_legale": "Décret 25-170 & LF 2026 (art. 143) — Supports de stockage vierges admis ANAE",
@@ -2208,7 +2973,17 @@
     {
       "code_hs": "9003.11.00.00",
       "designation": "Lunettes de vue, montures optiques et verres correcteurs",
-      "keywords": ["lunettes de vue", "lunette de vue", "monture optique", "lunettes optiques", "verres correcteurs", "optique", "lunettes lecture", "نظارات طبية", "إطارات طبية"],
+      "keywords": [
+        "lunettes de vue",
+        "lunette de vue",
+        "monture optique",
+        "lunettes optiques",
+        "verres correcteurs",
+        "optique",
+        "lunettes lecture",
+        "نظارات طبية",
+        "إطارات طبية"
+      ],
       "micro_import": {
         "statut": "INTERDIT",
         "reference_legale": "Décret 25-170 (Domaine 3) — Verres correcteurs et dispositifs optiques médicaux exclus",
@@ -2238,7 +3013,17 @@
     {
       "code_hs": "8708.99.10.00",
       "designation": "Accessoires intérieurs et esthétiques auto (tapis, housses de siège, pare-soleil — hors pièces mécaniques)",
-      "keywords": ["accessoire auto", "accessoires auto", "tapis voiture", "housse siege", "pare soleil", "organiseur voiture", "support telephone voiture", "إكسسوارات السيارة", "بساط سيارة"],
+      "keywords": [
+        "accessoire auto",
+        "accessoires auto",
+        "tapis voiture",
+        "housse siege",
+        "pare soleil",
+        "organiseur voiture",
+        "support telephone voiture",
+        "إكسسوارات السيارة",
+        "بساط سيارة"
+      ],
       "micro_import": {
         "statut": "AUTORISE",
         "reference_legale": "Décret 25-170 & LF 2026 (art. 143) — Accessoires confort habitacle admis (hors pièces mécaniques)",
@@ -2268,7 +3053,18 @@
     {
       "code_hs": "3924.10.20.00",
       "designation": "Puériculture et accessoires bébé (biberons sans BPA, tétines, porte-bébés, bavoirs)",
-      "keywords": ["bebe", "puericulture", "biberon", "tetine", "porte bebe", "bavoir", "sucette", "مستلزمات الرضع", "رضاعة", "لهاية"],
+      "keywords": [
+        "bebe",
+        "puericulture",
+        "biberon",
+        "tetine",
+        "porte bebe",
+        "bavoir",
+        "sucette",
+        "مستلزمات الرضع",
+        "رضاعة",
+        "لهاية"
+      ],
       "micro_import": {
         "statut": "AUTORISE",
         "reference_legale": "Décret 25-170 & LF 2026 (art. 143) — Articles de puériculture admis ANAE",
@@ -2299,7 +3095,17 @@
     {
       "code_hs": "4201.00.00.00",
       "designation": "Accessoires pour animaux de compagnie (colliers, laisses, gamelles, jouets)",
-      "keywords": ["accessoire animaux", "animalerie", "collier chien", "laisse", "gamelle", "litiere", "jouet chat", "مستلزمات الحيوانات", "طوق قطط"],
+      "keywords": [
+        "accessoire animaux",
+        "animalerie",
+        "collier chien",
+        "laisse",
+        "gamelle",
+        "litiere",
+        "jouet chat",
+        "مستلزمات الحيوانات",
+        "طوق قطط"
+      ],
       "micro_import": {
         "statut": "AUTORISE",
         "reference_legale": "Décret 25-170 & LF 2026 (art. 143) — Accessoires non alimentaires pour animaux admis ANAE",
@@ -2329,7 +3135,15 @@
     {
       "code_hs": "2309.10.00.00",
       "designation": "Aliments pour animaux de compagnie (croquettes, pâtées chiens et chats)",
-      "keywords": ["croquettes", "nourriture chat", "nourriture chien", "aliment animaux", "patee chat", "طعام القطط", "اكل كلاب"],
+      "keywords": [
+        "croquettes",
+        "nourriture chat",
+        "nourriture chien",
+        "aliment animaux",
+        "patee chat",
+        "طعام القطط",
+        "اكل كلاب"
+      ],
       "micro_import": {
         "statut": "INTERDIT",
         "reference_legale": "Décret 25-170 (Domaine 4 & 6) — Aliments animaux soumis à contrôle sanitaire/vétérinaire",
@@ -2358,7 +3172,16 @@
     {
       "code_hs": "8543.70.10.00",
       "designation": "Matériel de minage de cryptomonnaies (ASIC, rigs GPU)",
-      "keywords": ["minage crypto", "mineur crypto", "asic", "antminer", "bitcoin miner", "rig minage", "تعدين العملات الرقمية", "بيتكوين"],
+      "keywords": [
+        "minage crypto",
+        "mineur crypto",
+        "asic",
+        "antminer",
+        "bitcoin miner",
+        "rig minage",
+        "تعدين العملات الرقمية",
+        "بيتكوين"
+      ],
       "micro_import": {
         "statut": "INTERDIT",
         "reference_legale": "Décret 25-170 (Domaine 6) — Matériel de minage crypto explicitement prohibé",
@@ -2385,7 +3208,17 @@
     {
       "code_hs": "0201.30.00.00",
       "designation": "Viandes, produits laitiers et denrées périssables (chaîne du froid)",
-      "keywords": ["viande", "fromage", "produit laitier", "beurre frais", "charcuterie", "perissable", "لحوم", "أجبان", "مشتقات الحليب"],
+      "keywords": [
+        "viande",
+        "fromage",
+        "produit laitier",
+        "beurre frais",
+        "charcuterie",
+        "perissable",
+        "لحوم",
+        "أجبان",
+        "مشتقات الحليب"
+      ],
       "micro_import": {
         "statut": "INTERDIT",
         "reference_legale": "Décret 25-170 (Domaine 6) — Viandes, laitiers et denrées périssables exclus",
@@ -2414,7 +3247,20 @@
     {
       "code_hs": "9999.00.02.00",
       "designation": "Tabac, cigares, chicha, alcools et boissons alcoolisées",
-      "keywords": ["tabac", "cigarette", "cigare", "chicha", "maassel", "alcool", "vin", "whisky", "تبغ", "سجائر", "معسل", "كحول"],
+      "keywords": [
+        "tabac",
+        "cigarette",
+        "cigare",
+        "chicha",
+        "maassel",
+        "alcool",
+        "vin",
+        "whisky",
+        "تبغ",
+        "سجائر",
+        "معسل",
+        "كحول"
+      ],
       "micro_import": {
         "statut": "INTERDIT",
         "reference_legale": "Décret 25-170 (Domaine 6) — Tabac et alcools exclus de la micro-importation",
@@ -2442,7 +3288,17 @@
     {
       "code_hs": "0602.90.00.00",
       "designation": "Plantes vivantes, boutures, graines et semences agricoles",
-      "keywords": ["plante vivante", "graines", "semences", "bouture", "arbre", "fleur fraiche", "بذور", "شتلات", "نباتات حية"],
+      "keywords": [
+        "plante vivante",
+        "graines",
+        "semences",
+        "bouture",
+        "arbre",
+        "fleur fraiche",
+        "بذور",
+        "شتلات",
+        "نباتات حية"
+      ],
       "micro_import": {
         "statut": "INTERDIT",
         "reference_legale": "Décret 25-170 (Domaine 6) — Plantes vivantes et semences exclues ANAE",
@@ -2471,7 +3327,17 @@
     {
       "code_hs": "4901.99.00.00",
       "designation": "Livres, manuels éducatifs et supports imprimés conformes",
-      "keywords": ["livre", "livres", "manuel", "roman", "dictionnaire", "livre enfant", "كتاب", "كتب", "قصة"],
+      "keywords": [
+        "livre",
+        "livres",
+        "manuel",
+        "roman",
+        "dictionnaire",
+        "livre enfant",
+        "كتاب",
+        "كتب",
+        "قصة"
+      ],
       "micro_import": {
         "statut": "AUTORISE",
         "reference_legale": "Décret 25-170 & LF 2026 (art. 143) — Livres conformes à l'ordre public admis ANAE",
@@ -2501,7 +3367,15 @@
     {
       "code_hs": "8525.89.10.00",
       "designation": "Caméras de vidéosurveillance Wi-Fi / IP grand public et babyphones",
-      "keywords": ["camera surveillance", "camera wifi", "webcam surveillance", "babyphone", "sonnette video", "كاميرا مراقبة", "كاميرا واي فاي"],
+      "keywords": [
+        "camera surveillance",
+        "camera wifi",
+        "webcam surveillance",
+        "babyphone",
+        "sonnette video",
+        "كاميرا مراقبة",
+        "كاميرا واي فاي"
+      ],
       "micro_import": {
         "statut": "SOUMIS_A_REGLEMENTATION",
         "reference_legale": "Décret 25-170 (Domaine 2 & 4) + Décret 09-410 & ARPT",
@@ -2531,7 +3405,15 @@
     {
       "code_hs": "9021.10.00.00",
       "designation": "Articles orthopédiques (attelles, semelles médicales, ceintures lombaires médicales)",
-      "keywords": ["orthopedique", "attelle", "genouillere medicale", "ceinture lombaire", "semelle orthopedique", "جبيرة", "حزام طبي"],
+      "keywords": [
+        "orthopedique",
+        "attelle",
+        "genouillere medicale",
+        "ceinture lombaire",
+        "semelle orthopedique",
+        "جبيرة",
+        "حزام طبي"
+      ],
       "micro_import": {
         "statut": "INTERDIT",
         "reference_legale": "Décret 25-170 (Domaine 3) — Articles orthopédiques classés dispositifs médicaux",
@@ -2559,7 +3441,15 @@
     {
       "code_hs": "8513.10.00.00",
       "designation": "Lampes torches LED, frontales et lampes solaires portables (sans laser)",
-      "keywords": ["lampe torche", "torche led", "lampe frontale", "lampe solaire", "lanterne camping", "كشاف", "مصباح يدوي"],
+      "keywords": [
+        "lampe torche",
+        "torche led",
+        "lampe frontale",
+        "lampe solaire",
+        "lanterne camping",
+        "كشاف",
+        "مصباح يدوي"
+      ],
       "micro_import": {
         "statut": "AUTORISE",
         "reference_legale": "Décret 25-170 & LF 2026 (art. 143) — Éclairage portable grand public admis ANAE",
@@ -2589,7 +3479,15 @@
     {
       "code_hs": "6203.90.00.00",
       "designation": "Tenues et vêtements militaires ou de camouflage réglementaires",
-      "keywords": ["vetement militaire", "tenue militaire", "treillis", "camouflage militaire", "uniforme militaire", "الألبسة العسكرية", "لباس عسكري"],
+      "keywords": [
+        "vetement militaire",
+        "tenue militaire",
+        "treillis",
+        "camouflage militaire",
+        "uniforme militaire",
+        "الألبسة العسكرية",
+        "لباس عسكري"
+      ],
       "micro_import": {
         "statut": "INTERDIT",
         "reference_legale": "Décret 25-170 (Domaine 5 & 6) — Tenues militaires explicitement interdites",
@@ -2616,7 +3514,20 @@
     {
       "code_hs": "0106.00.00.00",
       "designation": "Animaux vivants (chiens, chats, oiseaux, poissons d'ornement)",
-      "keywords": ["animal vivant", "animaux vivants", "chien", "chat", "oiseau", "perroquet", "canari", "حيوانات حية", "حيوان أليف", "طائر", "قط", "كلب"],
+      "keywords": [
+        "animal vivant",
+        "animaux vivants",
+        "chien",
+        "chat",
+        "oiseau",
+        "perroquet",
+        "canari",
+        "حيوانات حية",
+        "حيوان أليف",
+        "طائر",
+        "قط",
+        "كلب"
+      ],
       "micro_import": {
         "statut": "INTERDIT",
         "reference_legale": "Décret 25-170 (Domaine 6) — Animaux vivants exclus de la micro-importation commerciale",
@@ -2645,7 +3556,18 @@
     {
       "code_hs": "3824.99.00.00",
       "designation": "Intrants industriels, matières premières chimiques et solvants industriels",
-      "keywords": ["intrant industriel", "intrants industriels", "matiere premiere", "matieres premieres", "produit chimique", "solvant industriel", "resine industrielle", "مدخلات صناعية", "مواد أولية", "مواد كيميائية"],
+      "keywords": [
+        "intrant industriel",
+        "intrants industriels",
+        "matiere premiere",
+        "matieres premieres",
+        "produit chimique",
+        "solvant industriel",
+        "resine industrielle",
+        "مدخلات صناعية",
+        "مواد أولية",
+        "مواد كيميائية"
+      ],
       "micro_import": {
         "statut": "INTERDIT",
         "reference_legale": "Décret 25-170 (Domaine 1 & 6) — Intrants industriels et produits chimiques dangereux exclus",
@@ -2675,7 +3597,18 @@
     {
       "code_hs": "3604.10.00.00",
       "designation": "Articles pyrotechniques, feux d'artifice, pétards et matières explosives",
-      "keywords": ["feu d artifice", "feux d artifice", "petard", "petards", "pyrotechnie", "explosif", "fusée eclairante", "ألعاب نارية", "مفرقعات", "متفجرات"],
+      "keywords": [
+        "feu d artifice",
+        "feux d artifice",
+        "petard",
+        "petards",
+        "pyrotechnie",
+        "explosif",
+        "fusée eclairante",
+        "ألعاب نارية",
+        "مفرقعات",
+        "متفجرات"
+      ],
       "micro_import": {
         "statut": "INTERDIT",
         "reference_legale": "Décret 25-170 (Domaine 1) — Matières explosives et pyrotechniques prohibées",
@@ -2702,7 +3635,17 @@
     {
       "code_hs": "3915.90.00.00",
       "designation": "Déchets, rebuts plastiques/métalliques, ferraille et matières usagées à recycler",
-      "keywords": ["dechet", "dechets", "ferraille", "rebut", "rebuts", "plastique recycle", "occassion industriel", "نفايات", "خردة"],
+      "keywords": [
+        "dechet",
+        "dechets",
+        "ferraille",
+        "rebut",
+        "rebuts",
+        "plastique recycle",
+        "occassion industriel",
+        "نفايات",
+        "خردة"
+      ],
       "micro_import": {
         "statut": "INTERDIT",
         "reference_legale": "Décret 25-170 (Domaine 6) — Déchets et rebuts explicitement interdits",
@@ -2729,7 +3672,16 @@
     {
       "code_hs": "8526.91.00.00",
       "designation": "Traceurs GPS professionnels, balises de géolocalisation et matériel de cryptographie",
-      "keywords": ["traceur gps", "tracker gps", "balise gps", "equipement cryptographie", "chiffrement", "mouchard gps", "جهاز تتبع", "تجهيزات حساسة"],
+      "keywords": [
+        "traceur gps",
+        "tracker gps",
+        "balise gps",
+        "equipement cryptographie",
+        "chiffrement",
+        "mouchard gps",
+        "جهاز تتبع",
+        "تجهيزات حساسة"
+      ],
       "micro_import": {
         "statut": "INTERDIT",
         "reference_legale": "Décret 25-170 (Domaine 2) + Décret 09-410 — Équipements sensibles prohibés",
