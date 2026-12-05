@@ -18,60 +18,466 @@ jobs:
       - name: Récupérer le dépôt
         uses: actions/checkout@v4
 
-      - name: Valider le JSON, surveiller ANAE.dz et actualiser la version
+      - name: Configurer Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Installer le SDK Gemini (@google/genai)
         run: |
-          node -e '
-          const fs = require("fs");
+          if [ -f package-lock.json ]; then
+            npm ci --omit=dev
+          elif [ ! -d node_modules/@google/genai ]; then
+            npm install --no-save @google/genai
+          fi
 
-          async function run() {
-            // 1. Lecture et validation de sécurité du fichier JSON
-            const raw = fs.readFileSync("tarif-douane-dz.json", "utf8");
-            const db = JSON.parse(raw);
+      - name: Scruter ANAE / DGD / JORADP via IA et mettre à jour tarif-douane-dz.json
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GITHUB_EVENT_NAME: ${{ github.event_name }}
+        run: |
+          node --input-type=module <<'EOF'
+          import fs from 'node:fs';
+          import path from 'node:path';
+          import { GoogleGenAI } from '@google/genai';
 
-            if (!Array.isArray(db.items) || db.items.length < 10) {
-              throw new Error("Sécurité : Le fichier JSON est invalide ou contient moins de 10 produits.");
-            }
+          const ROOT_DIR = process.cwd();
+          const MASTER_JSON_PATH = path.join(ROOT_DIR, 'tarif-douane-dz.json');
+          const PUBLIC_JSON_PATH = path.join(ROOT_DIR, 'public', 'data', 'tarif-douane-dz.json');
 
-            // 2. Vérification des mises à jour sur le portail officiel ANAE.dz
-            let anaeLastUpdate = db.anaeLastUpdate || "";
+          const FETCH_TIMEOUT_MS = 15_000;
+          const VALID_STATUTS = new Set(['AUTORISE', 'SOUMIS_A_REGLEMENTATION', 'INTERDIT']);
+
+          const OFFICIAL_SOURCES = [
+            { id: 'anae_home', label: 'Portail ANAE', url: 'https://anae.dz', type: 'html' },
+            {
+              id: 'anae_d1',
+              label: 'ANAE Domaine 1 (Prohibés & sensibles)',
+              url: 'https://anae.dz/micro-importer/prohibited/detail/1/',
+              type: 'html',
+            },
+            {
+              id: 'anae_d2',
+              label: 'ANAE Domaine 2 (Équipements sensibles)',
+              url: 'https://anae.dz/micro-importer/prohibited/detail/2/',
+              type: 'html',
+            },
+            {
+              id: 'anae_d3',
+              label: 'ANAE Domaine 3 (Pharmaceutiques & médicaux)',
+              url: 'https://anae.dz/micro-importer/prohibited/detail/3/',
+              type: 'html',
+            },
+            {
+              id: 'anae_d4',
+              label: 'ANAE Domaine 4 (Règlements / autorisations spéciales)',
+              url: 'https://anae.dz/micro-importer/prohibited/detail/4/',
+              type: 'html',
+            },
+            {
+              id: 'anae_d5',
+              label: 'ANAE Domaine 5 (Sécurité, ordre public & bonnes mœurs)',
+              url: 'https://anae.dz/micro-importer/prohibited/detail/5/',
+              type: 'html',
+            },
+            {
+              id: 'anae_d6',
+              label: 'ANAE Domaine 6 (Liste détaillée des biens exclus)',
+              url: 'https://anae.dz/micro-importer/prohibited/detail/6/',
+              type: 'html',
+            },
+            {
+              id: 'anae_pdf',
+              label: 'ANAE PDF officiel A20250628',
+              url: 'https://anae.dz/media/MICRO-IMP/A20250628.pdf',
+              type: 'head',
+            },
+            {
+              id: 'dgd_tarif',
+              label: 'DGD Tarif douanier officiel',
+              url: 'https://www.douane.gov.dz/spip.php?page=tarif_douanier',
+              type: 'html',
+            },
+            {
+              id: 'dgd_home',
+              label: 'Direction Générale des Douanes (DGD)',
+              url: 'https://www.douane.gov.dz/',
+              type: 'html',
+            },
+            {
+              id: 'joradp_decret',
+              label: 'JORADP n°40 2025 (Décret 25-170)',
+              url: 'https://www.joradp.dz/FTP/jo-arabe/2025/A2025040.pdf',
+              type: 'head',
+            },
+            {
+              id: 'joradp_home',
+              label: 'Journal Officiel (JORADP)',
+              url: 'https://www.joradp.dz/',
+              type: 'html',
+            },
+          ];
+
+          function stripHtml(html) {
+            return String(html || '')
+              .replace(/<script[\s\S]*?<\/script>/gi, ' ')
+              .replace(/<style[\s\S]*?<\/style>/gi, ' ')
+              .replace(/<[^>]+>/g, ' ')
+              .replace(/&nbsp;/gi, ' ')
+              .replace(/&amp;/gi, '&')
+              .replace(/&lt;/gi, '<')
+              .replace(/&gt;/gi, '>')
+              .replace(/&quot;/gi, '"')
+              .replace(/\s+/g, ' ')
+              .trim();
+          }
+
+          async function fetchSourceSnapshot(source) {
+            const controller = new AbortController();
+            const timer = setTimeout(() => controller.abort(), FETCH_TIMEOUT_MS);
             try {
-              const res = await fetch("https://anae.dz");
-              if (res.ok) {
-                const html = await res.text();
-                const match = html.match(/آخر تحديث:\s*([^<]+)/);
-                if (match && match[1]) {
-                  anaeLastUpdate = match[1].trim();
-                }
+              const res = await fetch(source.url, {
+                method: source.type === 'head' ? 'HEAD' : 'GET',
+                signal: controller.signal,
+                headers: {
+                  'User-Agent': 'Patchi-Douane-DZ-Updater/1.0',
+                  Accept: 'text/html,application/xhtml+xml,application/pdf,*/*',
+                },
+              });
+              if (!res.ok) {
+                return { id: source.id, label: source.label, url: source.url, ok: false, status: res.status };
               }
+              if (source.type === 'head') {
+                return {
+                  id: source.id,
+                  label: source.label,
+                  url: source.url,
+                  ok: true,
+                  status: res.status,
+                  lastModified: res.headers.get('last-modified') || '',
+                  etag: res.headers.get('etag') || '',
+                  contentLength: res.headers.get('content-length') || '',
+                };
+              }
+              const html = await res.text();
+              const text = stripHtml(html);
+              const anaeMatch = html.match(/آخر تحديث:\s*([^<\n]+)/);
+              return {
+                id: source.id,
+                label: source.label,
+                url: source.url,
+                ok: true,
+                status: res.status,
+                anaeLastUpdate: anaeMatch?.[1]?.trim() || '',
+                excerpt: text.slice(0, 3000),
+              };
             } catch (err) {
-              console.log("Portail ANAE temporairement inaccessible, poursuite de la validation locale.");
-            }
-
-            // 3. Mise à jour automatique de la version et de la date si changement détecté
-            const now = new Date();
-            const todayPrefix = now.toISOString().slice(0, 10).replace(/-/g, ".");
-            const currentHour = String(now.getUTCHours()).padStart(2, "0") + String(now.getUTCMinutes()).padStart(2, "0");
-
-            const anaeChanged = anaeLastUpdate && db.anaeLastUpdate !== anaeLastUpdate;
-            const pushedByUser = process.env.GITHUB_EVENT_NAME === "push";
-
-            if (anaeChanged || pushedByUser) {
-              if (anaeLastUpdate) db.anaeLastUpdate = anaeLastUpdate;
-              db.updatedAt = now.toISOString();
-              db.version = `${todayPrefix}.${currentHour}`;
-              fs.writeFileSync("tarif-douane-dz.json", JSON.stringify(db, null, 2) + "\n");
-              console.log("Base mise à jour avec succès -> Version :", db.version);
-            } else {
-              console.log("Aucun changement détecté. Version actuelle maintenue :", db.version);
+              return {
+                id: source.id,
+                label: source.label,
+                url: source.url,
+                ok: false,
+                error: err instanceof Error ? err.message : String(err),
+              };
+            } finally {
+              clearTimeout(timer);
             }
           }
 
-          run();
-          '
+          function sanitizeRegimeInfo(raw) {
+            if (!raw || typeof raw !== 'object' || Array.isArray(raw)) return null;
+            const statut = typeof raw.statut === 'string' ? raw.statut.trim().toUpperCase() : '';
+            if (!VALID_STATUTS.has(statut)) return null;
+
+            const dd = Number(raw.droit_douane_percent);
+            const tva = Number(raw.tva_percent);
+            const reference_legale =
+              typeof raw.reference_legale === 'string' ? raw.reference_legale.trim().slice(0, 220) : '';
+            const autres_taxes =
+              typeof raw.autres_taxes === 'string' ? raw.autres_taxes.trim().slice(0, 180) : '';
+            const conseil = typeof raw.conseil === 'string' ? raw.conseil.trim().slice(0, 320) : '';
+            const demarches = Array.isArray(raw.demarches)
+              ? raw.demarches
+                  .filter((d) => typeof d === 'string' && d.trim().length > 0)
+                  .map((d) => d.trim())
+                  .slice(0, 10)
+              : [];
+
+            if (!reference_legale || !autres_taxes || !conseil || demarches.length === 0) return null;
+            if (!Number.isFinite(dd) || dd < 0 || dd > 200) return null;
+            if (!Number.isFinite(tva) || tva < 0 || tva > 100) return null;
+
+            return {
+              statut,
+              reference_legale,
+              droit_douane_percent: dd,
+              tva_percent: tva,
+              autres_taxes,
+              demarches,
+              conseil,
+            };
+          }
+
+          function sanitizeTariffItem(raw) {
+            if (!raw || typeof raw !== 'object' || Array.isArray(raw)) return null;
+            const code_hs = typeof raw.code_hs === 'string' ? raw.code_hs.trim().slice(0, 24) : '';
+            if (!/^\d{4}\.\d{2}/.test(code_hs)) return null;
+
+            const designation =
+              typeof raw.designation === 'string' ? raw.designation.trim().slice(0, 200) : '';
+            const keywords = Array.isArray(raw.keywords)
+              ? raw.keywords
+                  .filter((k) => typeof k === 'string' && k.trim().length > 0)
+                  .map((k) => k.trim())
+                  .slice(0, 40)
+              : [];
+            const micro_import = sanitizeRegimeInfo(raw.micro_import);
+            const import_ordinaire = sanitizeRegimeInfo(raw.import_ordinaire);
+
+            if (!designation || keywords.length === 0 || !micro_import || !import_ordinaire) return null;
+
+            return {
+              code_hs,
+              designation,
+              keywords,
+              micro_import,
+              import_ordinaire,
+            };
+          }
+
+          function extractJsonObject(text) {
+            const raw = String(text || '').trim();
+            const fenced = raw.match(/```(?:json)?\s*([\s\S]*?)```/i);
+            const candidate = fenced ? fenced[1].trim() : raw;
+            const firstBrace = candidate.indexOf('{');
+            const lastBrace = candidate.lastIndexOf('}');
+            if (firstBrace === -1 || lastBrace === -1 || lastBrace <= firstBrace) {
+              throw new Error('Aucun objet JSON valide retourné par Gemini.');
+            }
+            return JSON.parse(candidate.slice(firstBrace, lastBrace + 1));
+          }
+
+          async function queryGeminiRegulatoryUpdate(db, snapshots) {
+            const apiKey = (process.env.GEMINI_API_KEY || '').trim();
+            if (!apiKey) {
+              console.log('GEMINI_API_KEY non défini : étape IA ignorée (validation locale + scraping ANAE uniquement).');
+              return null;
+            }
+
+            const ai = new GoogleGenAI({
+              apiKey,
+              httpOptions: {
+                headers: {
+                  'User-Agent': 'aistudio-build',
+                },
+              },
+            });
+
+            const model = (process.env.GEMINI_MODEL || 'gemini-4-hydrogen').trim();
+            const compactCatalog = db.items.map((it) => ({
+              code_hs: it.code_hs,
+              designation: it.designation,
+              micro: `${it.micro_import.statut} (DD ${it.micro_import.droit_douane_percent}%, TVA ${it.micro_import.tva_percent}%)`,
+              ord: `${it.import_ordinaire.statut} (DD ${it.import_ordinaire.droit_douane_percent}%, TVA ${it.import_ordinaire.tva_percent}%)`,
+            }));
+
+            const scrapedSummary = snapshots
+              .map((s) =>
+                s.ok
+                  ? `SOURCE ${s.label} (${s.url}) [OK HTTP ${s.status}]${s.anaeLastUpdate ? ` anaeLastUpdate="${s.anaeLastUpdate}"` : ''}${s.lastModified ? ` lastModified="${s.lastModified}"` : ''}\n${s.excerpt || ''}`
+                  : `SOURCE ${s.label} (${s.url}) [INACCESSIBLE: ${s.status || s.error}]`,
+              )
+              .join('\n\n---\n\n');
+
+            const todayIso = new Date().toISOString().slice(0, 10);
+            const prompt = `Tu es un expert en réglementation douanière algérienne (Direction Générale des Douanes - DGD, Agence Nationale de l'Auto-Entrepreneur - ANAE, JORADP, Loi de Finances 2026 art. 143, Décret exécutif n° 25-170, Instruction interministérielle du 27 août 2025, Décret exécutif n° 09-410).
+
+          Date du jour : ${todayIso}.
+
+          Mission quotidienne :
+          1. Scrute et vérifie les URLs officielles suivantes grâce à tes outils (urlContext et googleSearch) :
+             - https://anae.dz/micro-importer/prohibited/detail/1/ à /6/
+             - https://anae.dz/media/MICRO-IMP/A20250628.pdf
+             - https://www.joradp.dz/FTP/jo-arabe/2025/A2025040.pdf
+             - https://www.douane.gov.dz/spip.php?page=tarif_douanier et https://www.douane.gov.dz/
+             - Recherche aussi sur Google toute nouvelle circulaire DGD, arrêté interministériel, Loi de Finances, ou mise à jour ANAE récente concernant le micro-importateur algérien ou le tarif douanier ordinaire (DD, TVA, PRCT, TCS, DAPS, interdictions/suspensions).
+          2. Compare les informations vérifiées avec notre catalogue actuel ci-dessous.
+          3. Si notre catalogue est déjà fidèle et à jour, réponds avec "hasChanges": false et des tableaux vides.
+          4. S'il existe une erreur réglementaire confirmée, un nouveau produit/exclusion officiel ANAE/DGD, ou une évolution de taux/loi, fournis UNIQUEMENT les éléments à corriger dans "updatedItems" et/ou à ajouter dans "newItems".
+
+          Règles strictes de schéma pour chaque item (updatedItems / newItems) :
+          - code_hs : string (ex: "3304.10.00.00", <= 24 car.)
+          - designation : string en français (<= 200 car.)
+          - keywords : tableau de strings (mots-clés français + arabes sans fautes, <= 40 entrées)
+          - micro_import & import_ordinaire : chacun doit contenir :
+            - statut : exactement "AUTORISE", "SOUMIS_A_REGLEMENTATION" ou "INTERDIT"
+            - reference_legale : string (<= 220 car.)
+            - droit_douane_percent : number (en micro-import autorisé/réglementé : 5 ; si interdit : 0)
+            - tva_percent : number (en micro-import : 0 ; en RC ordinaire : 19 ou 9 selon tarif DGD)
+            - autres_taxes : string (<= 180 car.)
+            - demarches : tableau de 1 à 6 strings claires
+            - conseil : string pratique (<= 320 car.)
+          - Ne jamais classer "faux ongles", "faux cils" ou "fausses plantes" en contrefaçon.
+
+          EXTRAITS LIVE RÉCUPÉRÉS PAR LE SCRIPT :
+          ${scrapedSummary}
+
+          CATALOGUE ACTUEL (${compactCatalog.length} catégories) :
+          ${JSON.stringify(compactCatalog)}
+
+          Réponds UNIQUEMENT par un objet JSON valide (sans texte autour) de la forme :
+          {
+            "hasChanges": boolean,
+            "summary": "résumé court en français",
+            "updatedItems": [],
+            "newItems": []
+          }`;
+
+            const response = await ai.models.generateContent({
+              model,
+              contents: prompt,
+              config: {
+                tools: [{ googleSearch: {} }, { urlContext: {} }],
+              },
+            });
+
+            const groundingChunks = response.candidates?.[0]?.groundingMetadata?.groundingChunks || [];
+            const sourceUrls = groundingChunks
+              .map((c) => c?.web?.uri || c?.retrievedContext?.uri)
+              .filter(Boolean);
+
+            if (sourceUrls.length > 0) {
+              console.log('Sources consultées par Gemini :', [...new Set(sourceUrls)].slice(0, 12).join(', '));
+            }
+
+            const parsed = extractJsonObject(response.text);
+            return {
+              hasChanges: Boolean(parsed.hasChanges),
+              summary: typeof parsed.summary === 'string' ? parsed.summary.trim() : '',
+              updatedItems: Array.isArray(parsed.updatedItems) ? parsed.updatedItems : [],
+              newItems: Array.isArray(parsed.newItems) ? parsed.newItems : [],
+              sourceCount: sourceUrls.length,
+            };
+          }
+
+          function appendJobSummary(markdown) {
+            const summaryPath = process.env.GITHUB_STEP_SUMMARY;
+            if (!summaryPath) return;
+            try {
+              fs.appendFileSync(summaryPath, markdown + '\n');
+            } catch {
+              // Ignore summary write issues outside GitHub Actions
+            }
+          }
+
+          async function run() {
+            if (!fs.existsSync(MASTER_JSON_PATH)) {
+              throw new Error(`Fichier introuvable : ${MASTER_JSON_PATH}`);
+            }
+
+            const raw = fs.readFileSync(MASTER_JSON_PATH, 'utf8');
+            const db = JSON.parse(raw);
+
+            if (!Array.isArray(db.items) || db.items.length < 10) {
+              throw new Error('Sécurité : Le fichier JSON est invalide ou contient moins de 10 produits.');
+            }
+
+            console.log(`Base actuelle : version=${db.version}, items=${db.items.length}`);
+
+            const snapshots = await Promise.all(OFFICIAL_SOURCES.map(fetchSourceSnapshot));
+            const okCount = snapshots.filter((s) => s.ok).length;
+            console.log(`Sources officielles interrogées : ${okCount}/${snapshots.length} accessibles.`);
+
+            const anaeHome = snapshots.find((s) => s.id === 'anae_home');
+            const latestAnaeUpdate = anaeHome?.anaeLastUpdate || db.anaeLastUpdate || '';
+            const anaeChanged = Boolean(latestAnaeUpdate && db.anaeLastUpdate !== latestAnaeUpdate);
+
+            let aiAppliedCount = 0;
+            let aiResult = null;
+            try {
+              aiResult = await queryGeminiRegulatoryUpdate(db, snapshots);
+            } catch (err) {
+              console.error('Erreur lors de la vérification IA :', err instanceof Error ? err.message : err);
+            }
+
+            if (aiResult) {
+              console.log(`Résumé IA : ${aiResult.summary || '(aucun)'}`);
+              const byCode = new Map(db.items.map((it, idx) => [String(it.code_hs).trim(), idx]));
+
+              for (const rawItem of aiResult.updatedItems) {
+                const clean = sanitizeTariffItem(rawItem);
+                if (!clean) continue;
+                const existingIdx = byCode.get(clean.code_hs);
+                if (existingIdx === undefined) continue;
+                if (JSON.stringify(db.items[existingIdx]) !== JSON.stringify(clean)) {
+                  db.items[existingIdx] = clean;
+                  aiAppliedCount += 1;
+                }
+              }
+
+              for (const rawItem of aiResult.newItems) {
+                const clean = sanitizeTariffItem(rawItem);
+                if (!clean) continue;
+                if (byCode.has(clean.code_hs)) continue;
+                byCode.set(clean.code_hs, db.items.length);
+                db.items.push(clean);
+                aiAppliedCount += 1;
+              }
+            }
+
+            const pushedByUser = process.env.GITHUB_EVENT_NAME === 'push';
+            const hasRealChanges = anaeChanged || aiAppliedCount > 0 || pushedByUser;
+
+            if (hasRealChanges) {
+              const now = new Date();
+              const todayPrefix = now.toISOString().slice(0, 10).replace(/-/g, '.');
+              const hhmm =
+                String(now.getUTCHours()).padStart(2, '0') + String(now.getUTCMinutes()).padStart(2, '0');
+
+              if (latestAnaeUpdate) db.anaeLastUpdate = latestAnaeUpdate;
+              db.updatedAt = now.toISOString();
+              db.version = `${todayPrefix}.${hhmm}`;
+
+              const serialized = JSON.stringify(db, null, 2) + '\n';
+              fs.writeFileSync(MASTER_JSON_PATH, serialized, 'utf8');
+
+              if (fs.existsSync(path.dirname(PUBLIC_JSON_PATH))) {
+                fs.writeFileSync(PUBLIC_JSON_PATH, serialized, 'utf8');
+              }
+
+              console.log(
+                `Base mise à jour -> version=${db.version}, items=${db.items.length}, modifs_IA=${aiAppliedCount}`,
+              );
+            } else {
+              console.log(`Aucun changement réglementaire détecté. Version conservée : ${db.version}`);
+            }
+
+            appendJobSummary(
+              [
+                '### Mise à jour Douane DZ (Patchi)',
+                `- **Sources accessibles** : ${okCount}/${snapshots.length}`,
+                `- **Statut ANAE** : ${anaeChanged ? `nouvelle date (${latestAnaeUpdate})` : 'inchangé'}`,
+                `- **Modifications IA appliquées** : ${aiAppliedCount}`,
+                `- **Version finale** : \`${db.version}\` (${db.items.length} catégories)`,
+                aiResult?.summary ? `- **Résumé IA** : ${aiResult.summary}` : '',
+              ]
+                .filter(Boolean)
+                .join('\n'),
+            );
+          }
+
+          run().catch((err) => {
+            console.error(err);
+            process.exit(1);
+          });
+          EOF
 
       - name: Publier automatiquement sur GitHub
         run: |
           git config user.name "Patchi-Bot"
           git config user.email "bot@patchi.dz"
           git add tarif-douane-dz.json
-          git diff --staged --quiet || (git commit -m "chore(douane): mise à jour automatique version & ANAE" && git push)
+          if [ -f public/data/tarif-douane-dz.json ]; then
+            git add public/data/tarif-douane-dz.json
+          fi
+          git diff --staged --quiet || (git commit -m "chore(douane): mise à jour automatique IA & sources officielles" && git push)
