@@ -1,0 +1,1208 @@
+{
+  "version": "2026.12.2",
+  "updatedAt": "2026-12-05T05:00:00.000Z",
+  "items": [
+    {
+      "code_hs": "3304.10.00.00",
+      "designation": "Produits de maquillage pour les lèvres (Rouge à lèvres, gloss, baume)",
+      "keywords": ["rouge a levres", "lipstick", "gloss", "baume levres", "maquillage levres", "احمر شفاه", "غلوس", "مكياج الشفاه"],
+      "micro_import": {
+        "statut": "AUTORISE",
+        "reference_legale": "Décret 25-170 — Autorisé via licence annuelle ANAE (Domaine 4 exempté)",
+        "droit_douane_percent": 5,
+        "tva_percent": 0,
+        "autres_taxes": "Droit unique forfaitaire de 5 % (TVA exonérée)",
+        "demarches": [
+          "Déclarer la facture sur anae.dz avant embarquement",
+          "Vérifier l'absence totale de contrefaçon (marque authentique ou sans marque)",
+          "Vérifier l'étiquetage (nom, pays d'origine) et durée de validité > 50 %",
+          "Respecter le plafond de 1 800 000 DA par déplacement (max 2 voyages/mois)"
+        ],
+        "conseil": "Importation légale et simplifiée avec votre carte d'auto-entrepreneur au taux fixe de 5 % sans autorisation sanitaire préalable."
+      },
+      "import_ordinaire": {
+        "statut": "SOUMIS_A_REGLEMENTATION",
+        "reference_legale": "Tarif Douanier DGD + Réglementation Ministère du Commerce / Santé",
+        "droit_douane_percent": 30,
+        "tva_percent": 19,
+        "autres_taxes": "TVA 19 % en cascade sur (Valeur + DD) + contrôle conformité DCP",
+        "demarches": [
+          "Autorisation préalable d'importation (Ministère de la Santé / Commerce)",
+          "Code-barres (EAN) imprimé d'origine sur chaque emballage",
+          "Certificat de conformité et d'analyse physico-chimique",
+          "Domiciliation bancaire obligatoire avant expédition"
+        ],
+        "conseil": "En import classique par registre du commerce, ce produit est bloqué en douane sans autorisation préalable et code-barres EAN."
+      }
+    },
+    {
+      "code_hs": "3304.99.00.00",
+      "designation": "Produits cosmétiques et soins de la peau (crèmes, sérums, fond de teint, écrans solaires)",
+      "keywords": ["cosmetique", "cosmetiques", "maquillage", "fond de teint", "mascara", "eyeliner", "palette", "vernis", "creme", "serum", "soin visage", "hydratant", "ecran solaire", "parapharmacie", "skincare", "تجميل", "كريم", "سيروم", "واقي شمس", "مكياج", "ماسكارا"],
+      "micro_import": {
+        "statut": "AUTORISE",
+        "reference_legale": "Décret 25-170 — Autorisé via licence annuelle ANAE (Domaine 4 exempté)",
+        "droit_douane_percent": 5,
+        "tva_percent": 0,
+        "autres_taxes": "Droit unique forfaitaire de 5 % (TVA 0 %)",
+        "demarches": [
+          "Déclaration préalable avec facture sur anae.dz avant le départ",
+          "Produits originaux ou sans marque uniquement (aucune contrefaçon)",
+          "Étiquetage lisible (nom, origine) et durée de validité restante > 50 %",
+          "Plafond cumulé de 1 800 000 DA par voyage"
+        ],
+        "conseil": "Profitez de l'exemption d'autorisation ministérielle offerte par le statut Auto-Entrepreneur sur anae.dz."
+      },
+      "import_ordinaire": {
+        "statut": "SOUMIS_A_REGLEMENTATION",
+        "reference_legale": "Tarif Douanier DGD + Arrêté sanitaire Ministère de la Santé / Commerce",
+        "droit_douane_percent": 30,
+        "tva_percent": 19,
+        "autres_taxes": "TVA 19 % sur (Valeur + DD) + TIC éventuelle sur cosmétiques de luxe",
+        "demarches": [
+          "Autorisation préalable du Ministère de la Santé / DSP obligatoire",
+          "Code-barres EAN imprimé à l'origine sur chaque unité de vente",
+          "Certificat d'analyse et de non-nocivité (sans hydroquinone ni mercure)",
+          "Étiquetage en arabe/français et domiciliation bancaire"
+        ],
+        "conseil": "En RC classique, ne chargez jamais de conteneur ou palette de cosmétiques sans agrément sanitaire préalable."
+      }
+    },
+    {
+      "code_hs": "3303.00.00.00",
+      "designation": "Parfums, eaux de parfum et eaux de toilette",
+      "keywords": ["parfum", "parfums", "eau de toilette", "eau de parfum", "cologne", "brume", "عطر", "عطور", "ريحت"],
+      "micro_import": {
+        "statut": "AUTORISE",
+        "reference_legale": "Décret 25-170 — Autorisé via licence annuelle ANAE (Domaine 4 exempté)",
+        "droit_douane_percent": 5,
+        "tva_percent": 0,
+        "autres_taxes": "Droit unique forfaitaire de 5 % (TVA 0 %)",
+        "demarches": [
+          "Déclarer les flacons sur anae.dz avant embarquement",
+          "Zéro contrefaçon de grandes marques (Domaine 6 strictement contrôlé)",
+          "Emballage scellé avec origine et date de validité > 50 %",
+          "Respecter les règles de soute aérienne pour liquides inflammables"
+        ],
+        "conseil": "Évitez absolument les copies ou testeurs de marques célèbres ; privilégiez les parfums orientaux ou marques originales."
+      },
+      "import_ordinaire": {
+        "statut": "SOUMIS_A_REGLEMENTATION",
+        "reference_legale": "Tarif Douanier DGD + Contrôle sanitaire et TIC parfums de luxe",
+        "droit_douane_percent": 30,
+        "tva_percent": 19,
+        "autres_taxes": "TVA 19 % sur (Valeur + DD) + TIC applicable selon catégorie",
+        "demarches": [
+          "Autorisation préalable du Ministère de la Santé / Commerce",
+          "Code-barres EAN imprimé d'origine + mention degré d'alcool",
+          "Certificat d'origine et attestation de conformité",
+          "Domiciliation bancaire obligatoire"
+        ],
+        "conseil": "Forte taxation et contrôle strict anti-contrefaçon et sanitaire en régime Registre de Commerce."
+      }
+    },
+    {
+      "code_hs": "6704.19.00.00",
+      "designation": "Faux cils, extensions et articles capillaires postiches",
+      "keywords": ["faux cils", "cils", "extensions cils", "perruque", "postiche", "رموش", "رموش اصطناعية", "شعر مستعار"],
+      "micro_import": {
+        "statut": "AUTORISE",
+        "reference_legale": "Décret 25-170 — Accessoires esthétiques admis (Domaine 4 ANAE)",
+        "droit_douane_percent": 5,
+        "tva_percent": 0,
+        "autres_taxes": "Droit unique forfaitaire de 5 %",
+        "demarches": [
+          "Déclaration préalable sur anae.dz avec facture",
+          "Privilégier les boîtes sans flacon de colle chimique non étiqueté",
+          "Aucune marque contrefaite sur le packaging",
+          "Plafond 1 800 000 DA par déplacement"
+        ],
+        "conseil": "Très rentable en micro-importation grâce au faible poids ; séparez les faux cils des colles si possible."
+      },
+      "import_ordinaire": {
+        "statut": "SOUMIS_A_REGLEMENTATION",
+        "reference_legale": "Tarif Douanier DGD + Contrôle DCP / Santé si colle cosmétique incluse",
+        "droit_douane_percent": 30,
+        "tva_percent": 19,
+        "autres_taxes": "TVA 19 % sur (Valeur + DD)",
+        "demarches": [
+          "Code-barres EAN imprimé à l'origine pour revente",
+          "Fiche de sécurité (FDS) et autorisation Santé si colle incluse",
+          "Certificat de conformité et domiciliation bancaire"
+        ],
+        "conseil": "En import ordinaire, la présence de tubes de colle déclenche systématiquement un contrôle sanitaire."
+      }
+    },
+    {
+      "code_hs": "6204.62.00.00",
+      "designation": "Vêtements et articles d'habillement neufs (hommes, femmes, enfants)",
+      "keywords": ["vetement", "vetements", "habit", "habits", "robe", "pantalon", "tshirt", "t-shirt", "chemise", "pret a porter", "textile", "pull", "veste", "ملابس", "ألبسة", "قميص", "سروال", "فستان", "حوايج"],
+      "micro_import": {
+        "statut": "AUTORISE",
+        "reference_legale": "Décret 25-170 — Prêt-à-porter neuf autorisé via carte Auto-Entrepreneur ANAE",
+        "droit_douane_percent": 5,
+        "tva_percent": 0,
+        "autres_taxes": "Droit unique forfaitaire de 5 % (TVA 0 %)",
+        "demarches": [
+          "Déclarer la facture fournisseur sur anae.dz avant le voyage",
+          "Articles 100 % neufs (la friperie reste strictement interdite)",
+          "Absence de logos ou marques contrefaites (Domaine 6)",
+          "Respecter le plafond de 1 800 000 DA par voyage"
+        ],
+        "conseil": "Régime très avantageux : 5 % fixe au lieu des 30 % + 19 % + DAPS du régime classique."
+      },
+      "import_ordinaire": {
+        "statut": "SOUMIS_A_REGLEMENTATION",
+        "reference_legale": "Tarif Douanier DGD + DAPS éventuel + Étiquetage textile Ministère du Commerce",
+        "droit_douane_percent": 30,
+        "tva_percent": 19,
+        "autres_taxes": "TVA 19 % sur (Valeur + DD) + DAPS éventuel selon sous-position tarifaire",
+        "demarches": [
+          "Code-barres (EAN) imprimé d'origine obligatoire sur chaque pièce",
+          "Étiquetage textile (composition, taille, pays d'origine)",
+          "Certificat d'origine et contrôle anti-contrefaçon",
+          "Domiciliation bancaire obligatoire"
+        ],
+        "conseil": "Vérifiez avant expédition si la sous-position est soumise au DAPS (Droit Additionnel Provisoire de Sauvegarde)."
+      }
+    },
+    {
+      "code_hs": "6403.99.00.00",
+      "designation": "Chaussures neuves de ville, sport et détente",
+      "keywords": ["chaussure", "chaussures", "basket", "baskets", "sneakers", "sandale", "botte", "sabot", "soulier", "أحذية", "حذاء", "صباط", "سبادري"],
+      "micro_import": {
+        "statut": "AUTORISE",
+        "reference_legale": "Décret 25-170 — Chaussures neuves admises sous licence ANAE",
+        "droit_douane_percent": 5,
+        "tva_percent": 0,
+        "autres_taxes": "Droit unique forfaitaire de 5 % (TVA 0 %)",
+        "demarches": [
+          "Déclarer le lot sur anae.dz avant le retour en Algérie",
+          "Paires neuves uniquement et sans contrefaçon de marques (Nike, Adidas, etc.)",
+          "Étiquetage origine/pointure et plafond 1 800 000 DA"
+        ],
+        "conseil": "Retirez les boîtes volumineuses si autorisé ou déclarez clairement des modèles sans marque pour éviter le rejet contrefaçon."
+      },
+      "import_ordinaire": {
+        "statut": "SOUMIS_A_REGLEMENTATION",
+        "reference_legale": "Tarif Douanier DGD + DAPS éventuel + Réglementation étiquetage / EAN",
+        "droit_douane_percent": 30,
+        "tva_percent": 19,
+        "autres_taxes": "TVA 19 % sur (Valeur + DD) + DAPS éventuel selon type de chaussure",
+        "demarches": [
+          "Code-barres EAN imprimé à l'origine sur chaque boîte",
+          "Vérification stricte d'absence de contrefaçon (autorisation de marque requise si marque déposée)",
+          "Certificat de conformité, d'origine et domiciliation bancaire"
+        ],
+        "conseil": "Les lots commerciaux de baskets sans licence officielle de marque sont systématiquement saisis."
+      }
+    },
+    {
+      "code_hs": "8708.99.00.00",
+      "designation": "Pièces détachées automobiles neuves (filtres, freinage, éclairage, carrosserie)",
+      "keywords": ["piece auto", "pieces auto", "piece detachee", "filtre", "plaquette frein", "amortisseur", "phare", "retroviseur", "pieces voiture", "قطع غيار", "بياس", "سيارة"],
+      "micro_import": {
+        "statut": "INTERDIT",
+        "reference_legale": "Décret 25-170 (Domaine 6) — Exclusion des pièces détachées auto en micro-importation",
+        "droit_douane_percent": 0,
+        "tva_percent": 0,
+        "autres_taxes": "Non éligible au régime Auto-Entrepreneur ANAE",
+        "demarches": [
+          "Catégorie exclue de la licence ANAE Micro-Import",
+          "Risque de blocage ou de bascule en taxation complète au poste frontière"
+        ],
+        "conseil": "Utilisez un Registre du Commerce spécialisé pièces de rechange pour importer cette catégorie légalement."
+      },
+      "import_ordinaire": {
+        "statut": "SOUMIS_A_REGLEMENTATION",
+        "reference_legale": "Tarif Douanier DGD + Réglementation sécurité organes auto",
+        "droit_douane_percent": 15,
+        "tva_percent": 19,
+        "autres_taxes": "TVA 19 % sur (Valeur + DD)",
+        "demarches": [
+          "Registre du commerce import pièces détachées neuves",
+          "Pièces neuves uniquement (occasion strictement interdite)",
+          "Certificat de conformité obligatoire pour pièces de sécurité (freins, direction, pneus)",
+          "Code-barres EAN et domiciliation bancaire"
+        ],
+        "conseil": "En import ordinaire (RC), les pièces neuves d'origine ou adaptables certifiées bénéficient souvent d'un DD réduit à 15 %."
+      }
+    },
+    {
+      "code_hs": "8714.10.00.00",
+      "designation": "Pièces de rechange pour motos, scooters et cycles",
+      "keywords": ["piece moto", "pieces moto", "scooter", "kit chaine", "piston", "piece de rechange", "قطع غيار دراجات", "موطو"],
+      "micro_import": {
+        "statut": "INTERDIT",
+        "reference_legale": "Décret 25-170 (Domaine 6) — Pièces détachées exclues du micro-import",
+        "droit_douane_percent": 0,
+        "tva_percent": 0,
+        "autres_taxes": "Non éligible ANAE",
+        "demarches": [
+          "Exclusion explicite des pièces détachées mécaniques en micro-importation"
+        ],
+        "conseil": "Passez par un importateur inscrit au Registre du Commerce pour les pièces de moto."
+      },
+      "import_ordinaire": {
+        "statut": "AUTORISE",
+        "reference_legale": "Tarif Douanier DGD — Importation commerciale RC pièces neuves",
+        "droit_douane_percent": 15,
+        "tva_percent": 19,
+        "autres_taxes": "TVA 19 % sur (Valeur + DD)",
+        "demarches": [
+          "Articles neufs sous emballage d'origine avec code-barres EAN",
+          "Certificat d'origine et facture commerciale domiciliée",
+          "Absence de contrefaçon de marque constructeur"
+        ],
+        "conseil": "Catégorie courante en importation RC classique avec droit de douane à 15 %."
+      }
+    },
+    {
+      "code_hs": "8483.90.00.00",
+      "designation": "Pièces de rechange pour machines industrielles et équipements mécaniques",
+      "keywords": ["piece machine", "pieces machines", "roulement", "courroie", "engrenage", "piece industrielle", "قطع غيار الآلات", "رولمان"],
+      "micro_import": {
+        "statut": "INTERDIT",
+        "reference_legale": "Décret 25-170 (Domaine 6) — Pièces détachées de machines exclues de l'ANAE",
+        "droit_douane_percent": 0,
+        "tva_percent": 0,
+        "autres_taxes": "Exclu du régime Auto-Entrepreneur",
+        "demarches": [
+          "Importation impossible sous carte d'auto-entrepreneur micro-importateur"
+        ],
+        "conseil": "Réservé aux entreprises et commerçants disposant d'un Registre du Commerce."
+      },
+      "import_ordinaire": {
+        "statut": "AUTORISE",
+        "reference_legale": "Tarif Douanier DGD — Pièces mécaniques industrielles neuves",
+        "droit_douane_percent": 15,
+        "tva_percent": 19,
+        "autres_taxes": "TVA 19 % sur (Valeur + DD)",
+        "demarches": [
+          "Facture commerciale, certificat d'origine et fiche technique",
+          "Domiciliation bancaire selon montant de l'opération",
+          "Pièces neuves uniquement"
+        ],
+        "conseil": "Les roulements, courroies et pièces industrielles neuves sont librement importables en RC."
+      }
+    },
+    {
+      "code_hs": "4202.22.00.00",
+      "designation": "Sacs à main, sacoches, cartables et maroquinerie",
+      "keywords": ["sac", "sacs", "sac a main", "sacoche", "cartable", "pochette", "maroquinerie", "portefeuille", "حقيبة", "حقائب", "صاك", "محفظة"],
+      "micro_import": {
+        "statut": "AUTORISE",
+        "reference_legale": "Décret 25-170 — Maroquinerie neuve autorisée ANAE",
+        "droit_douane_percent": 5,
+        "tva_percent": 0,
+        "autres_taxes": "Droit unique forfaitaire de 5 %",
+        "demarches": [
+          "Déclarer la facture sur anae.dz avant le départ",
+          "Aucune copie de marques de luxe (Domaine 6)",
+          "Plafond 1 800 000 DA par déplacement"
+        ],
+        "conseil": "Privilégiez des modèles sans logo de marque déposée pour passer la douane sans aucun blocage."
+      },
+      "import_ordinaire": {
+        "statut": "AUTORISE",
+        "reference_legale": "Tarif Douanier DGD — Maroquinerie commerciale",
+        "droit_douane_percent": 30,
+        "tva_percent": 19,
+        "autres_taxes": "TVA 19 % sur (Valeur + DD)",
+        "demarches": [
+          "Code-barres EAN imprimé à l'origine + étiquetage matière/origine",
+          "Vérification anti-contrefaçon et domiciliation bancaire"
+        ],
+        "conseil": "Importation fluide en RC si les modèles sont génériques ou sous marque propre."
+      }
+    },
+    {
+      "code_hs": "9615.19.00.00",
+      "designation": "Accessoires pour cheveux, pinces, barrettes et peignes",
+      "keywords": ["accessoire cheveux", "accessoires cheveux", "pince", "barrette", "elastique", "serre-tete", "chouchou", "peigne", "بنسة", "شعر", "إكسسوارات الشعر", "مشط"],
+      "micro_import": {
+        "statut": "AUTORISE",
+        "reference_legale": "Décret 25-170 — Articles courants éligibles ANAE",
+        "droit_douane_percent": 5,
+        "tva_percent": 0,
+        "autres_taxes": "Droit unique de 5 %",
+        "demarches": [
+          "Déclaration facture sur anae.dz",
+          "Produits neufs sans contrefaçon",
+          "Plafond 1 800 000 DA/voyage"
+        ],
+        "conseil": "Catégorie très fluide en micro-importation, légère et à forte rotation."
+      },
+      "import_ordinaire": {
+        "statut": "AUTORISE",
+        "reference_legale": "Tarif Douanier DGD",
+        "droit_douane_percent": 30,
+        "tva_percent": 19,
+        "autres_taxes": "TVA 19 % sur (Valeur + DD)",
+        "demarches": [
+          "Conditionnement commercial avec code-barres EAN",
+          "Facture domiciliée et certificat d'origine"
+        ],
+        "conseil": "Aucune formalité sanitaire particulière en RC."
+      }
+    },
+    {
+      "code_hs": "7117.19.00.00",
+      "designation": "Bijouterie de fantaisie (métaux communs, sans métaux précieux)",
+      "keywords": ["bijou", "bijoux", "bijouterie", "fantaisie", "bague", "collier", "bracelet", "boucles d oreilles", "إكسسوارات", "حلي", "خاتم", "سلسلة"],
+      "micro_import": {
+        "statut": "AUTORISE",
+        "reference_legale": "Décret 25-170 — Bijouterie fantaisie non précieuse autorisée ANAE",
+        "droit_douane_percent": 5,
+        "tva_percent": 0,
+        "autres_taxes": "Droit unique de 5 % (hors or/argent)",
+        "demarches": [
+          "Mentionner clairement « bijouterie fantaisie acier/alliage » sur la facture anae.dz",
+          "Ne pas importer de métaux précieux (or, argent) soumis au poinçon de garantie",
+          "Pas de copies de marques de joaillerie"
+        ],
+        "conseil": "L'acier inoxydable sans marque déposée passe très facilement à 5 %."
+      },
+      "import_ordinaire": {
+        "statut": "AUTORISE",
+        "reference_legale": "Tarif Douanier DGD",
+        "droit_douane_percent": 30,
+        "tva_percent": 19,
+        "autres_taxes": "TVA 19 % sur (Valeur + DD)",
+        "demarches": [
+          "Facture détaillant la matière (sans or ni argent)",
+          "Code-barres EAN et domiciliation bancaire"
+        ],
+        "conseil": "Évitez les pièces plaquées or susceptibles de demander une expertise de garantie."
+      }
+    },
+    {
+      "code_hs": "3924.10.00.00",
+      "designation": "Articles de ménage et ustensiles de cuisine (plastique, inox, verre)",
+      "keywords": ["cuisine", "accessoire cuisine", "ustensile", "boite", "vaisselle", "assiette", "tasse", "thermos", "gourde", "أدوات المطبخ", "مواعين", "صحون"],
+      "micro_import": {
+        "statut": "AUTORISE",
+        "reference_legale": "Décret 25-170 — Articles de maison autorisés ANAE",
+        "droit_douane_percent": 5,
+        "tva_percent": 0,
+        "autres_taxes": "Droit unique de 5 %",
+        "demarches": [
+          "Déclaration sur anae.dz avant le départ",
+          "Privilégier le logo contact alimentaire (Food Grade / sans BPA)",
+          "Plafond 1 800 000 DA/voyage"
+        ],
+        "conseil": "Idéal pour petits gadgets et accessoires de cuisine légers."
+      },
+      "import_ordinaire": {
+        "statut": "SOUMIS_A_REGLEMENTATION",
+        "reference_legale": "Tarif Douanier DGD + Contrôle conformité contact alimentaire (DCP)",
+        "droit_douane_percent": 30,
+        "tva_percent": 19,
+        "autres_taxes": "TVA 19 % sur (Valeur + DD)",
+        "demarches": [
+          "Certificat d'aptitude au contact alimentaire exigé aux frontières",
+          "Code-barres EAN imprimé d'origine + étiquetage arabe/français",
+          "Domiciliation bancaire"
+        ],
+        "conseil": "En quantité commerciale RC, exigez du fournisseur le certificat Food Grade."
+      }
+    },
+    {
+      "code_hs": "6302.21.00.00",
+      "designation": "Linge de lit, de table et de toilette neuf",
+      "keywords": ["linge", "drap", "draps", "serviette", "couverture", "couette", "taie", "oreiller", "أفرشة", "ملايات", "منشفة", "بطانية"],
+      "micro_import": {
+        "statut": "AUTORISE",
+        "reference_legale": "Décret 25-170 — Linge de maison neuf éligible ANAE",
+        "droit_douane_percent": 5,
+        "tva_percent": 0,
+        "autres_taxes": "Droit unique de 5 %",
+        "demarches": [
+          "Déclarer la facture sur anae.dz",
+          "Articles neufs uniquement et sans marque contrefaite",
+          "Plafond 1 800 000 DA/voyage"
+        ],
+        "conseil": "Attention au poids et volume en valise : privilégiez le linge léger."
+      },
+      "import_ordinaire": {
+        "statut": "AUTORISE",
+        "reference_legale": "Tarif Douanier DGD + Étiquetage textile",
+        "droit_douane_percent": 30,
+        "tva_percent": 19,
+        "autres_taxes": "TVA 19 % sur (Valeur + DD)",
+        "demarches": [
+          "Étiquetage composition textile en arabe/français",
+          "Code-barres EAN et domiciliation bancaire"
+        ],
+        "conseil": "Catégorie autorisée en RC classique avec étiquetage conforme."
+      }
+    },
+    {
+      "code_hs": "4820.10.00.00",
+      "designation": "Fournitures scolaires et articles de papeterie",
+      "keywords": ["papeterie", "cahier", "stylo", "fourniture scolaire", "bureau", "carnet", "crayon", "تجهيزات مدرسية", "كراس", "قلم", "أدوات مكتبية"],
+      "micro_import": {
+        "statut": "AUTORISE",
+        "reference_legale": "Décret 25-170 — Papeterie autorisée ANAE",
+        "droit_douane_percent": 5,
+        "tva_percent": 0,
+        "autres_taxes": "Droit unique de 5 %",
+        "demarches": [
+          "Déclaration sur anae.dz",
+          "Absence de solvants toxiques dans les colles/feutres",
+          "Plafond 1 800 000 DA"
+        ],
+        "conseil": "Très bon produit saisonnier (rentrée scolaire) en micro-import."
+      },
+      "import_ordinaire": {
+        "statut": "AUTORISE",
+        "reference_legale": "Tarif Douanier DGD",
+        "droit_douane_percent": 15,
+        "tva_percent": 19,
+        "autres_taxes": "TVA 19 % sur (Valeur + DD)",
+        "demarches": [
+          "Code-barres EAN et norme sécurité scolaire sans solvants",
+          "Facture domiciliée et certificat d'origine"
+        ],
+        "conseil": "Droit de douane réduit à 15 % sur une grande partie de la papeterie en RC."
+      }
+    },
+    {
+      "code_hs": "9004.10.00.00",
+      "designation": "Lunettes de soleil et montures non médicales",
+      "keywords": ["lunette", "lunettes", "lunettes soleil", "solaire", "monture", "نظارات", "نظارات شمسية"],
+      "micro_import": {
+        "statut": "AUTORISE",
+        "reference_legale": "Décret 25-170 — Lunettes solaires non médicales autorisées ANAE",
+        "droit_douane_percent": 5,
+        "tva_percent": 0,
+        "autres_taxes": "Droit unique de 5 %",
+        "demarches": [
+          "Déclaration sur anae.dz",
+          "Zéro contrefaçon de marques (Ray-Ban, Gucci, etc.)",
+          "Étiquette UV400 recommandée"
+        ],
+        "conseil": "Importez uniquement des modèles génériques ou marques originales non protégées."
+      },
+      "import_ordinaire": {
+        "statut": "AUTORISE",
+        "reference_legale": "Tarif Douanier DGD",
+        "droit_douane_percent": 30,
+        "tva_percent": 19,
+        "autres_taxes": "TVA 19 % sur (Valeur + DD)",
+        "demarches": [
+          "Code-barres EAN imprimé d'origine et contrôle anti-contrefaçon",
+          "Certificat d'origine et domiciliation bancaire"
+        ],
+        "conseil": "Les répliques de grandes marques sont systématiquement saisies."
+      }
+    },
+    {
+      "code_hs": "9102.11.00.00",
+      "designation": "Montres-bracelets classiques à quartz ou mécaniques (sans Bluetooth)",
+      "keywords": ["montre", "montres", "montre classique", "montre quartz", "horloge", "ساعة", "ساعات", "ساعة يد"],
+      "micro_import": {
+        "statut": "AUTORISE",
+        "reference_legale": "Décret 25-170 — Horlogerie classique non connectée admise ANAE",
+        "droit_douane_percent": 5,
+        "tva_percent": 0,
+        "autres_taxes": "Droit unique de 5 %",
+        "demarches": [
+          "Déclaration sur anae.dz (préciser montre quartz sans puce radio)",
+          "Absence totale de contrefaçon horlogère",
+          "Plafond 1 800 000 DA"
+        ],
+        "conseil": "Contrairement aux smartwatches, les montres quartz classiques ne requièrent aucune homologation ARPT."
+      },
+      "import_ordinaire": {
+        "statut": "AUTORISE",
+        "reference_legale": "Tarif Douanier DGD",
+        "droit_douane_percent": 30,
+        "tva_percent": 19,
+        "autres_taxes": "TVA 19 % sur (Valeur + DD)",
+        "demarches": [
+          "Code-barres EAN et preuve d'authenticité si marque déposée",
+          "Domiciliation bancaire obligatoire"
+        ],
+        "conseil": "Précisez bien sur la facture l'absence de fonction Bluetooth/Wi-Fi."
+      }
+    },
+    {
+      "code_hs": "3926.90.90.00",
+      "designation": "Accessoires passifs pour téléphones (coques, verres trempés, supports)",
+      "keywords": ["coque", "coque telephone", "etui", "verre trempe", "antichoc", "support telephone", "accessoire telephone", "كوفير", "جراب", "واقي شاشة"],
+      "micro_import": {
+        "statut": "AUTORISE",
+        "reference_legale": "Décret 25-170 — Accessoires passifs sans puce radio autorisés ANAE",
+        "droit_douane_percent": 5,
+        "tva_percent": 0,
+        "autres_taxes": "Droit unique de 5 % (hors ARPT)",
+        "demarches": [
+          "Déclaration sur anae.dz",
+          "Aucun composant Bluetooth/batterie ni logo contrefait",
+          "Plafond 1 800 000 DA"
+        ],
+        "conseil": "Produit star du micro-importateur : léger, pas d'ARPT, taxe fixe à 5 %."
+      },
+      "import_ordinaire": {
+        "statut": "AUTORISE",
+        "reference_legale": "Tarif Douanier DGD",
+        "droit_douane_percent": 30,
+        "tva_percent": 19,
+        "autres_taxes": "TVA 19 % sur (Valeur + DD)",
+        "demarches": [
+          "Code-barres EAN sur emballage commercial",
+          "Domiciliation bancaire et facture d'origine"
+        ],
+        "conseil": "Importation commerciale simple en RC si les coques sont sans logos contrefaits."
+      }
+    },
+    {
+      "code_hs": "8544.42.00.00",
+      "designation": "Câbles USB de charge et de données (sans bloc secteur)",
+      "keywords": ["cable", "cables", "cable usb", "type c", "lightning", "adaptateur passif", "كابل", "خيط شحن"],
+      "micro_import": {
+        "statut": "AUTORISE",
+        "reference_legale": "Décret 25-170 — Câbles bas voltage admis ANAE",
+        "droit_douane_percent": 5,
+        "tva_percent": 0,
+        "autres_taxes": "Droit unique de 5 %",
+        "demarches": [
+          "Déclaration sur anae.dz",
+          "Éviter les copies de câbles Apple/Samsung",
+          "Plafond 1 800 000 DA"
+        ],
+        "conseil": "Les câbles USB seuls passent très facilement sans contrôle secteur 220V."
+      },
+      "import_ordinaire": {
+        "statut": "AUTORISE",
+        "reference_legale": "Tarif Douanier DGD",
+        "droit_douane_percent": 15,
+        "tva_percent": 19,
+        "autres_taxes": "TVA 19 % sur (Valeur + DD)",
+        "demarches": [
+          "Code-barres EAN et conformité électrique bas voltage",
+          "Domiciliation bancaire"
+        ],
+        "conseil": "Droit de douane à 15 % sur câbles et connecteurs."
+      }
+    },
+    {
+      "code_hs": "4202.12.00.00",
+      "designation": "Valises, malles et sacs de voyage neufs",
+      "keywords": ["valise", "bagage", "sac de voyage", "trolley", "sac a dos", "حقيبة سفر", "فاليزة", "كابة"],
+      "micro_import": {
+        "statut": "AUTORISE",
+        "reference_legale": "Décret 25-170 — Bagagerie neuve admise ANAE",
+        "droit_douane_percent": 5,
+        "tva_percent": 0,
+        "autres_taxes": "Droit unique de 5 %",
+        "demarches": [
+          "Déclaration facture sur anae.dz",
+          "Articles neufs sans contrefaçon",
+          "Plafond 1 800 000 DA"
+        ],
+        "conseil": "Optimisez votre franchise bagage en imbriquant les valises."
+      },
+      "import_ordinaire": {
+        "statut": "AUTORISE",
+        "reference_legale": "Tarif Douanier DGD",
+        "droit_douane_percent": 30,
+        "tva_percent": 19,
+        "autres_taxes": "TVA 19 % sur (Valeur + DD)",
+        "demarches": [
+          "Code-barres EAN imprimé d'origine",
+          "Domiciliation bancaire et certificat d'origine"
+        ],
+        "conseil": "Catégorie standard sans restriction sanitaire particulière."
+      }
+    },
+    {
+      "code_hs": "8205.59.00.00",
+      "designation": "Outillage à main (tournevis, clés, pinces, coffrets mécaniques)",
+      "keywords": ["outil", "outils", "outillage", "tournevis", "cle", "pince bricolage", "marteau", "معدات", "أدوات يدوية", "تورنيفيس"],
+      "micro_import": {
+        "statut": "AUTORISE",
+        "reference_legale": "Décret 25-170 — Petit outillage manuel admis ANAE",
+        "droit_douane_percent": 5,
+        "tva_percent": 0,
+        "autres_taxes": "Droit unique de 5 %",
+        "demarches": [
+          "Déclaration sur anae.dz",
+          "Aucun laser haute puissance ni lame assimilée à une arme",
+          "Respecter le poids autorisé en bagage avion"
+        ],
+        "conseil": "Privilégiez les coffrets légers de précision (électronique/horlogerie)."
+      },
+      "import_ordinaire": {
+        "statut": "AUTORISE",
+        "reference_legale": "Tarif Douanier DGD",
+        "droit_douane_percent": 15,
+        "tva_percent": 19,
+        "autres_taxes": "TVA 19 % sur (Valeur + DD)",
+        "demarches": [
+          "Code-barres EAN et certificat d'origine",
+          "Domiciliation bancaire"
+        ],
+        "conseil": "Droits réduits à 15 % en RC pour l'outillage manuel."
+      }
+    },
+    {
+      "code_hs": "9506.91.00.00",
+      "designation": "Articles et équipements de sport et de fitness",
+      "keywords": ["sport", "fitness", "elastique sport", "tapis yoga", "gants sport", "sportif", "رياضة", "أدوات رياضية"],
+      "micro_import": {
+        "statut": "AUTORISE",
+        "reference_legale": "Décret 25-170 — Équipements sportifs grand public admis ANAE",
+        "droit_douane_percent": 5,
+        "tva_percent": 0,
+        "autres_taxes": "Droit unique de 5 %",
+        "demarches": [
+          "Déclaration sur anae.dz",
+          "Hors équipements de tir ou armes d'arts martiaux",
+          "Plafond 1 800 000 DA"
+        ],
+        "conseil": "Les bandes élastiques, gants et accessoires fitness passent sans formalité complexe."
+      },
+      "import_ordinaire": {
+        "statut": "AUTORISE",
+        "reference_legale": "Tarif Douanier DGD",
+        "droit_douane_percent": 30,
+        "tva_percent": 19,
+        "autres_taxes": "TVA 19 % sur (Valeur + DD)",
+        "demarches": [
+          "Code-barres EAN et certificat de conformité",
+          "Domiciliation bancaire"
+        ],
+        "conseil": "Importation commerciale fluide en RC."
+      }
+    },
+    {
+      "code_hs": "5703.29.00.00",
+      "designation": "Tapis, paillassons et articles de décoration textile",
+      "keywords": ["tapis", "paillasson", "decoration", "deco", "rideau", "زربية", "تبي", "ديكور", "ستائر"],
+      "micro_import": {
+        "statut": "AUTORISE",
+        "reference_legale": "Décret 25-170 — Décoration et tapis légers admis ANAE",
+        "droit_douane_percent": 5,
+        "tva_percent": 0,
+        "autres_taxes": "Droit unique de 5 %",
+        "demarches": [
+          "Déclaration sur anae.dz",
+          "Articles neufs uniquement",
+          "Plafond 1 800 000 DA"
+        ],
+        "conseil": "Vérifiez le poids en soute avant le voyage."
+      },
+      "import_ordinaire": {
+        "statut": "AUTORISE",
+        "reference_legale": "Tarif Douanier DGD + Étiquetage textile",
+        "droit_douane_percent": 30,
+        "tva_percent": 19,
+        "autres_taxes": "TVA 19 % sur (Valeur + DD) + TIC éventuelle sur tapis de luxe",
+        "demarches": [
+          "Étiquetage fibres et dimensions",
+          "Code-barres EAN et domiciliation bancaire"
+        ],
+        "conseil": "Vérifiez la matière exacte sur le tarif douanier."
+      }
+    },
+    {
+      "code_hs": "8517.13.00.00",
+      "designation": "Smartphones et téléphones cellulaires",
+      "keywords": ["smartphone", "telephone", "iphone", "samsung", "xiaomi", "portable", "mobile", "tablette", "هاتف", "تلفون", "موبايل", "تابليت"],
+      "micro_import": {
+        "statut": "SOUMIS_A_REGLEMENTATION",
+        "reference_legale": "Décret 25-170 + Réglementation ARPT / IMEI télécoms",
+        "droit_douane_percent": 5,
+        "tva_percent": 0,
+        "autres_taxes": "Soumis au contrôle ARPT et plafonds télécoms",
+        "demarches": [
+          "Déclaration anae.dz + vérification conformité ARPT des modèles",
+          "Déclaration des numéros IMEI si exigée au poste frontière",
+          "Vérifier l'éligibilité du lot auprès d'anae.dz avant achat massif"
+        ],
+        "conseil": "Les lots commerciaux de smartphones font l'objet d'un contrôle rigoureux IMEI / ARPT."
+      },
+      "import_ordinaire": {
+        "statut": "SOUMIS_A_REGLEMENTATION",
+        "reference_legale": "Tarif Douanier DGD + Homologation obligatoire ARPT",
+        "droit_douane_percent": 30,
+        "tva_percent": 19,
+        "autres_taxes": "TVA 19 % sur (Valeur + DD) + redevances d'homologation ARPT",
+        "demarches": [
+          "Homologation obligatoire auprès de l'ARPT",
+          "Déclaration complète de la liste IMEI et agrément importateur télécoms",
+          "Code-barres EAN et domiciliation bancaire"
+        ],
+        "conseil": "Impossible de dédouaner un lot commercial en RC sans homologation ARPT préalable."
+      }
+    },
+    {
+      "code_hs": "8517.62.00.00",
+      "designation": "Appareils connectés Bluetooth / Wi-Fi (smartwatches, écouteurs sans fil, routeurs)",
+      "keywords": ["montre connectee", "smartwatch", "ecouteurs bluetooth", "airpods", "earbuds", "enceinte bluetooth", "wifi", "routeur", "ساعة ذكية", "سماعات بلوتوث", "روتور"],
+      "micro_import": {
+        "statut": "SOUMIS_A_REGLEMENTATION",
+        "reference_legale": "Décret 25-170 + Réglementation équipements radioélectriques (ARPT)",
+        "droit_douane_percent": 5,
+        "tva_percent": 0,
+        "autres_taxes": "Droit unique 5 % sous réserve de conformité radio",
+        "demarches": [
+          "Déclaration sur anae.dz avec fiche modèle",
+          "Modèles grand public basse puissance (Bluetooth/Wi-Fi CE/FCC) uniquement",
+          "Pas de copies d'AirPods/Apple Watch (Domaine 6)"
+        ],
+        "conseil": "Évitez les répliques AirPods/Apple Watch et vérifiez la fiche CE."
+      },
+      "import_ordinaire": {
+        "statut": "SOUMIS_A_REGLEMENTATION",
+        "reference_legale": "Tarif Douanier DGD + Homologation ARPT obligatoire",
+        "droit_douane_percent": 30,
+        "tva_percent": 19,
+        "autres_taxes": "TVA 19 % sur (Valeur + DD) + frais de dossier ARPT",
+        "demarches": [
+          "Homologation ARPT obligatoire pour tout équipement radio (Bluetooth, Wi-Fi, 4G/5G)",
+          "Certificat CE/FCC et code-barres EAN",
+          "Domiciliation bancaire obligatoire"
+        ],
+        "conseil": "Vérifiez avant commande que la référence est déjà homologuée auprès de l'ARPT."
+      }
+    },
+    {
+      "code_hs": "8504.40.00.00",
+      "designation": "Chargeurs secteur, alimentations et batteries externes (Powerbanks)",
+      "keywords": ["chargeur", "powerbank", "batterie externe", "adaptateur secteur", "bloc charge", "شاحن", "باور بانك", "بطارية"],
+      "micro_import": {
+        "statut": "AUTORISE",
+        "reference_legale": "Décret 25-170 — Accessoires électriques conformes CE admis ANAE",
+        "droit_douane_percent": 5,
+        "tva_percent": 0,
+        "autres_taxes": "Droit unique de 5 %",
+        "demarches": [
+          "Déclaration sur anae.dz",
+          "Powerbanks strictement en bagage cabine (< 100 Wh), jamais en soute avion",
+          "Marquage CE obligatoire et zéro contrefaçon"
+        ],
+        "conseil": "Attention aux restrictions strictes des compagnies aériennes sur les batteries lithium."
+      },
+      "import_ordinaire": {
+        "statut": "SOUMIS_A_REGLEMENTATION",
+        "reference_legale": "Tarif Douanier DGD + Contrôle conformité sécurité électrique DCP",
+        "droit_douane_percent": 30,
+        "tva_percent": 19,
+        "autres_taxes": "TVA 19 % sur (Valeur + DD)",
+        "demarches": [
+          "Certificat de conformité sécurité électrique (CE / LVD)",
+          "Code-barres EAN imprimé d'origine",
+          "Domiciliation bancaire"
+        ],
+        "conseil": "Exigez les rapports de tests électriques du fabricant pour le passage DCP."
+      }
+    },
+    {
+      "code_hs": "9503.00.90.00",
+      "designation": "Jouets, poupées, jeux de construction et peluches pour enfants",
+      "keywords": ["jouet", "jouets", "peluche", "poupee", "lego", "voiture enfant", "jeux", "ألعاب", "لعبة", "ألعاب أطفال"],
+      "micro_import": {
+        "statut": "AUTORISE",
+        "reference_legale": "Décret 25-170 — Jouets neufs conformes admis ANAE",
+        "droit_douane_percent": 5,
+        "tva_percent": 0,
+        "autres_taxes": "Droit unique de 5 %",
+        "demarches": [
+          "Déclaration sur anae.dz",
+          "Marquage CE et avertissement d'âge sur l'emballage",
+          "Hors jouets à caméra/drone ou armes factices réalistes"
+        ],
+        "conseil": "Vérifiez le marquage CE sur les boîtes et évitez les jouets assimilables à des armes."
+      },
+      "import_ordinaire": {
+        "statut": "SOUMIS_A_REGLEMENTATION",
+        "reference_legale": "Tarif Douanier DGD + Contrôle sécurité jouets aux frontières (DCP)",
+        "droit_douane_percent": 30,
+        "tva_percent": 19,
+        "autres_taxes": "TVA 19 % sur (Valeur + DD)",
+        "demarches": [
+          "Certificat de conformité normes jouets (EN71 / sans phtalates)",
+          "Notice et avertissements d'âge en arabe/français",
+          "Code-barres EAN et domiciliation bancaire"
+        ],
+        "conseil": "Le contrôle qualité DCP exige systématiquement le rapport EN71 en RC."
+      }
+    },
+    {
+      "code_hs": "2106.90.90.00",
+      "designation": "Compléments alimentaires, vitamines et protéines sportives",
+      "keywords": ["complement alimentaire", "complements alimentaires", "vitamine", "vitamines", "proteine", "whey", "collagene", "omega", "مكملات غذائية", "فيتامينات", "بروتين"],
+      "micro_import": {
+        "statut": "SOUMIS_A_REGLEMENTATION",
+        "reference_legale": "Décret 25-170 + Contrôle sanitaire DLUO > 50 % et substances autorisées",
+        "droit_douane_percent": 5,
+        "tva_percent": 0,
+        "autres_taxes": "Soumis au contrôle sanitaire à l'entrée",
+        "demarches": [
+          "Déclaration anae.dz et vérification que le produit n'est pas classé médicament",
+          "Emballage scellé d'origine avec date de validité > 50 %",
+          "Vérifier l'éligibilité exacte sur anae.dz (certains compléments exigent un avis Santé)"
+        ],
+        "conseil": "Prudence sur les compléments assimilables à des produits pharmaceutiques ou dopants."
+      },
+      "import_ordinaire": {
+        "statut": "SOUMIS_A_REGLEMENTATION",
+        "reference_legale": "Tarif Douanier DGD + Autorisation Ministère de la Santé / Commerce",
+        "droit_douane_percent": 30,
+        "tva_percent": 19,
+        "autres_taxes": "TVA 19 % sur (Valeur + DD) + frais d'analyses laboratoire",
+        "demarches": [
+          "Autorisation préalable du Ministère de la Santé / Commerce obligatoire",
+          "Certificat d'analyse, certificat Halal si gélatine et étiquetage en arabe",
+          "Code-barres EAN imprimé d'origine et domiciliation bancaire"
+        ],
+        "conseil": "Catégorie très sensible en RC : dossier sanitaire complet obligatoire avant expédition."
+      }
+    },
+    {
+      "code_hs": "8516.79.00.00",
+      "designation": "Petit électroménager (mixeurs, sèche-cheveux, fers à lisser, cafetières)",
+      "keywords": ["electromenager", "blender", "mixeur", "bouilloire", "fer a lisser", "seche cheveux", "cafetiere", "friteuse", "كهرومنزلية", "خلاط", "مجفف شعر"],
+      "micro_import": {
+        "statut": "AUTORISE",
+        "reference_legale": "Décret 25-170 — Petit électroménager admissible ANAE",
+        "droit_douane_percent": 5,
+        "tva_percent": 0,
+        "autres_taxes": "Droit unique de 5 %",
+        "demarches": [
+          "Déclaration sur anae.dz",
+          "Appareils neufs conformes 220-240V / prise EU",
+          "Plafond 1 800 000 DA"
+        ],
+        "conseil": "Les appareils compacts de coiffure (lisseurs, sèche-cheveux) sont populaires en micro-import."
+      },
+      "import_ordinaire": {
+        "statut": "SOUMIS_A_REGLEMENTATION",
+        "reference_legale": "Tarif Douanier DGD + Contrôle sécurité électrique et énergétique (DCP)",
+        "droit_douane_percent": 30,
+        "tva_percent": 19,
+        "autres_taxes": "TVA 19 % sur (Valeur + DD)",
+        "demarches": [
+          "Certificat de conformité électrique (CE / LVD) 220-240V 50Hz",
+          "Code-barres EAN, notice en arabe/français",
+          "Domiciliation bancaire obligatoire"
+        ],
+        "conseil": "Exigez la prise européenne et la certification CE complète."
+      }
+    },
+    {
+      "code_hs": "9018.90.00.00",
+      "designation": "Dispositifs et appareils médicaux (tensiomètres, glucomètres, oxymètres)",
+      "keywords": ["medical", "tensiometre", "glucometre", "oxymetre", "thermometre medical", "stethoscope", "materiel medical", "طبي", "جهاز قياس الضغط", "جهاز السكري"],
+      "micro_import": {
+        "statut": "INTERDIT",
+        "reference_legale": "Décret 25-170 (Domaine 6) — Dispositifs médicaux réservés aux opérateurs agréés MIPH",
+        "droit_douane_percent": 0,
+        "tva_percent": 0,
+        "autres_taxes": "Exclu du commerce micro-import",
+        "demarches": [
+          "Revente commerciale impossible sans agrément MIPH / Ministère de la Santé",
+          "Tolérance strictement limitée à 1 appareil d'usage médical personnel avec justificatif"
+        ],
+        "conseil": "Ne commandez pas de lots commerciaux de matériel médical avec une carte Auto-Entrepreneur."
+      },
+      "import_ordinaire": {
+        "statut": "SOUMIS_A_REGLEMENTATION",
+        "reference_legale": "Tarif Douanier DGD + Homologation MIPH / Ministère de la Santé",
+        "droit_douane_percent": 5,
+        "tva_percent": 9,
+        "autres_taxes": "TVA réduite 9 % sur (Valeur + DD) (ou exonération selon nomenclature)",
+        "demarches": [
+          "Agrément d'importateur de dispositifs médicaux (MIPH)",
+          "Enregistrement et homologation du dispositif médical",
+          "Certificat CE médical, ISO 13485 et domiciliation bancaire"
+        ],
+        "conseil": "Fiscalité allégée (5 % DD, 9 % TVA) mais réservée aux sociétés agréées."
+      }
+    },
+    {
+      "code_hs": "1806.90.00.00",
+      "designation": "Produits alimentaires secs emballés (chocolat, café, thé, confiseries)",
+      "keywords": ["alimentaire", "chocolat", "cafe", "confiserie", "epice", "the", "biscuit", "produit alimentaire", "مواد غذائية", "شوكولاتة", "قهوة", "شاي"],
+      "micro_import": {
+        "statut": "SOUMIS_A_REGLEMENTATION",
+        "reference_legale": "Décret 25-170 + Contrôle sanitaire/DLUO > 50 % aux frontières",
+        "droit_douane_percent": 5,
+        "tva_percent": 0,
+        "autres_taxes": "Contrôle sanitaire / phytosanitaire possible",
+        "demarches": [
+          "Déclaration sur anae.dz + durée de validité restante > 50 % obligatoire",
+          "Emballage d'origine fermé avec ingrédients visibles",
+          "Certification Halal si présence d'ingrédients d'origine animale"
+        ],
+        "conseil": "Vérifiez toujours les dates limites et le caractère non périssable avant l'achat."
+      },
+      "import_ordinaire": {
+        "statut": "SOUMIS_A_REGLEMENTATION",
+        "reference_legale": "Tarif Douanier DGD + Contrôle qualité / phytosanitaire / Halal",
+        "droit_douane_percent": 30,
+        "tva_percent": 19,
+        "autres_taxes": "TVA 19 % sur (Valeur + DD) + DAPS éventuel sur certaines confiseries",
+        "demarches": [
+          "Étiquetage obligatoire imprimé en arabe d'origine (ingrédients, DLUO > 50 %)",
+          "Certificat sanitaire/phytosanitaire, certificat d'origine et certificat Halal",
+          "Code-barres EAN et domiciliation bancaire"
+        ],
+        "conseil": "Les autocollants en arabe apposés manuellement sont souvent rejetés au port."
+      }
+    },
+    {
+      "code_hs": "8539.52.00.00",
+      "designation": "Lampes LED, ampoules et luminaires d'intérieur",
+      "keywords": ["led", "lampe", "ampoule", "eclairage", "spot", "ruban led", "projecteur", "مصباح", "إنارة", "ليد"],
+      "micro_import": {
+        "statut": "AUTORISE",
+        "reference_legale": "Décret 25-170 — Éclairage LED grand public admis ANAE",
+        "droit_douane_percent": 5,
+        "tva_percent": 0,
+        "autres_taxes": "Droit unique de 5 %",
+        "demarches": [
+          "Déclaration sur anae.dz",
+          "Marquage CE et tension 220-240V ou USB 5V",
+          "Plafond 1 800 000 DA"
+        ],
+        "conseil": "Les rubans LED et lampes décoratives USB sont très simples à transporter."
+      },
+      "import_ordinaire": {
+        "statut": "SOUMIS_A_REGLEMENTATION",
+        "reference_legale": "Tarif Douanier DGD + Contrôle efficacité énergétique / sécurité électrique",
+        "droit_douane_percent": 30,
+        "tva_percent": 19,
+        "autres_taxes": "TVA 19 % sur (Valeur + DD)",
+        "demarches": [
+          "Étiquette énergétique et certificat CE (LVD / EMC)",
+          "Code-barres EAN imprimé d'origine",
+          "Domiciliation bancaire"
+        ],
+        "conseil": "Vérifiez l'étiquetage énergétique réglementaire pour l'importation commerciale RC."
+      }
+    },
+    {
+      "code_hs": "8806.21.00.00",
+      "designation": "Drones civils et aéronefs télépilotés (avec ou sans caméra)",
+      "keywords": ["drone", "drones", "quadricoptere", "dji", "camera volante", "طائرة بدون طيار", "درون"],
+      "micro_import": {
+        "statut": "INTERDIT",
+        "reference_legale": "Décret 25-170 (Domaine 6) + Interdiction sécuritaire MDN / Intérieur",
+        "droit_douane_percent": 0,
+        "tva_percent": 0,
+        "autres_taxes": "Saisie immédiate aux frontières",
+        "demarches": [
+          "Importation formellement interdite sans autorisation préalable MDN / Ministère de l'Intérieur",
+          "Saisie systématique dans les ports, aéroports et colis postaux"
+        ],
+        "conseil": "N'emportez jamais de drone (même mini-drone jouet avec caméra) sous peine de saisie."
+      },
+      "import_ordinaire": {
+        "statut": "INTERDIT",
+        "reference_legale": "Réglementation nationale aéronefs télépilotés — Autorisation préalable spéciale obligatoire",
+        "droit_douane_percent": 0,
+        "tva_percent": 0,
+        "autres_taxes": "Prohibé sans autorisation sécuritaire expresse",
+        "demarches": [
+          "Autorisation préalable exceptionnelle des autorités compétentes (MDN / Intérieur / ANAC)"
+        ],
+        "conseil": "Interdit à l'importation commerciale libre."
+      }
+    },
+    {
+      "code_hs": "6309.00.00.00",
+      "designation": "Vêtements usagés et articles de friperie",
+      "keywords": ["friperie", "chiffon", "vetements usages", "vetement occasion", "seconde main", "balat", "شيفون", "بالات", "ملابس مستعملة"],
+      "micro_import": {
+        "statut": "INTERDIT",
+        "reference_legale": "Décret 25-170 — Articles neufs uniquement + interdiction friperie",
+        "droit_douane_percent": 0,
+        "tva_percent": 0,
+        "autres_taxes": "Prohibé",
+        "demarches": [
+          "Le régime Auto-Entrepreneur n'autorise que les articles neufs avec facture"
+        ],
+        "conseil": "Importez exclusivement des vêtements neufs étiquetés."
+      },
+      "import_ordinaire": {
+        "statut": "INTERDIT",
+        "reference_legale": "Code des Douanes & Commerce extérieur — Friperie prohibée",
+        "droit_douane_percent": 0,
+        "tva_percent": 0,
+        "autres_taxes": "Prohibé à l'importation commerciale",
+        "demarches": [
+          "Importation commerciale de vêtements usagés formellement interdite en Algérie"
+        ],
+        "conseil": "Tout lot commercial d'occasion est refoulé ou saisi."
+      }
+    },
+    {
+      "code_hs": "9999.00.01.00",
+      "designation": "Marchandises contrefaites ou copies non autorisées de marques",
+      "keywords": ["contrefacon", "contrefait", "replique", "copie", "faux", "fake", "1:1", "aaa", "تقليد", "مزور", "كوبي"],
+      "micro_import": {
+        "statut": "INTERDIT",
+        "reference_legale": "Décret 25-170 (Domaine 6) — Zéro tolérance contrefaçon",
+        "droit_douane_percent": 0,
+        "tva_percent": 0,
+        "autres_taxes": "Confiscation et amendes douanières",
+        "demarches": [
+          "Prohibition absolue de toute marchandise contrefaite"
+        ],
+        "conseil": "Exigez des produits sans marque ou sous marque originale autorisée."
+      },
+      "import_ordinaire": {
+        "statut": "INTERDIT",
+        "reference_legale": "Code des Douanes — Protection de la propriété intellectuelle",
+        "droit_douane_percent": 0,
+        "tva_percent": 0,
+        "autres_taxes": "Saisie, destruction et amende multiple",
+        "demarches": [
+          "Saisie immédiate et poursuites en l'absence d'autorisation du titulaire de la marque"
+        ],
+        "conseil": "Ne tentez jamais d'importer des copies même en petite quantité."
+      }
+    },
+    {
+      "code_hs": "8525.89.90.00",
+      "designation": "Matériel de surveillance dissimulé (caméras/micros espions, objets piégés)",
+      "keywords": ["camera espion", "micro espion", "stylo camera", "lunette camera", "traceur gps cache", "كاميرا تجسس", "ميكرو تجسس"],
+      "micro_import": {
+        "statut": "INTERDIT",
+        "reference_legale": "Décret 25-170 (Domaine 6) + Équipements sensibles prohibés",
+        "droit_douane_percent": 0,
+        "tva_percent": 0,
+        "autres_taxes": "Matériel sensible interdit",
+        "demarches": [
+          "Prohibition totale d'introduction sur le territoire national"
+        ],
+        "conseil": "Ne transportez jamais de caméras cachées dans des stylos, lunettes ou chargeurs."
+      },
+      "import_ordinaire": {
+        "statut": "INTERDIT",
+        "reference_legale": "Réglementation sécuritaire — Équipements de captation dissimulés prohibés",
+        "droit_douane_percent": 0,
+        "tva_percent": 0,
+        "autres_taxes": "Saisie et poursuites judiciaires",
+        "demarches": [
+          "Importation interdite sauf autorisation spéciale des services de sécurité"
+        ],
+        "conseil": "Prohibition totale pour les opérateurs privés."
+      }
+    },
+    {
+      "code_hs": "8517.69.10.00",
+      "designation": "Talkies-walkies, émetteurs-récepteurs radio et brouilleurs d'ondes",
+      "keywords": ["talkie walkie", "talkie-walkie", "radio emetteur", "baofeng", "brouilleur", "جهاز لاسلكي", "طوكي والكي", "تشويش"],
+      "micro_import": {
+        "statut": "INTERDIT",
+        "reference_legale": "Décret 25-170 (Domaine 6) — Équipements radio sensibles interdits",
+        "droit_douane_percent": 0,
+        "tva_percent": 0,
+        "autres_taxes": "Prohibé sans licence sécuritaire et ARPT",
+        "demarches": [
+          "Strictement interdit en micro-importation"
+        ],
+        "conseil": "Même pour un usage randonnée ou chantier, ces appareils sont confisqués."
+      },
+      "import_ordinaire": {
+        "statut": "INTERDIT",
+        "reference_legale": "Réglementation ARPT & Sécurité nationale — Fréquences réservées",
+        "droit_douane_percent": 0,
+        "tva_percent": 0,
+        "autres_taxes": "Brouilleurs strictement prohibés ; talkies soumis à agrément sécuritaire",
+        "demarches": [
+          "Licence spéciale ARPT + autorisation préalable Ministère de l'Intérieur / MDN"
+        ],
+        "conseil": "Brouilleurs totalement interdits ; émetteurs radio bloqués sans autorisation spéciale."
+      }
+    },
+    {
+      "code_hs": "8543.70.90.00",
+      "designation": "Cigarettes électroniques, puffs jetables et e-liquides",
+      "keywords": ["cigarette electronique", "vape", "puff", "e-liquide", "eliquide", "chicha electronique", "فيب", "سيجارة إلكترونية", "شيشة إلكترونية"],
+      "micro_import": {
+        "statut": "INTERDIT",
+        "reference_legale": "Décret 25-170 + Interdiction de commercialisation vapotage",
+        "droit_douane_percent": 0,
+        "tva_percent": 0,
+        "autres_taxes": "Saisie douanière",
+        "demarches": [
+          "Importation interdite dans le cadre du micro-import commercial"
+        ],
+        "conseil": "Les lots de puffs et e-liquides sont systématiquement saisis aux frontières."
+      },
+      "import_ordinaire": {
+        "statut": "INTERDIT",
+        "reference_legale": "Réglementation commerciale et sanitaire Algérie",
+        "droit_douane_percent": 0,
+        "tva_percent": 0,
+        "autres_taxes": "Commerce et importation non agréés",
+        "demarches": [
+          "Importation commerciale interdite en Algérie"
+        ],
+        "conseil": "Évitez tout achat de puffs, cigarettes électroniques ou e-liquides pour revente."
+      }
+    },
+    {
+      "code_hs": "9304.00.00.00",
+      "designation": "Armes blanches, tasers, sprays d'autodéfense et répliques airsoft",
+      "keywords": ["taser", "bombe lacrymogene", "poivre", "couteau tactique", "arme blanche", "matraque", "pistolet airsoft", "صاعق", "سلاح أبيض", "غاز مسيل للدموع"],
+      "micro_import": {
+        "statut": "INTERDIT",
+        "reference_legale": "Décret 25-170 (Domaine 6) + Code pénal / Armes prohibées",
+        "droit_douane_percent": 0,
+        "tva_percent": 0,
+        "autres_taxes": "Prohibition totale",
+        "demarches": [
+          "Saisie immédiate et poursuites pénales"
+        ],
+        "conseil": "Ne transportez aucun spray d'autodéfense, couteau tactique, taser ou réplique."
+      },
+      "import_ordinaire": {
+        "statut": "INTERDIT",
+        "reference_legale": "Législation sur les armes et équipements de 6e catégorie",
+        "droit_douane_percent": 0,
+        "tva_percent": 0,
+        "autres_taxes": "Prohibition totale",
+        "demarches": [
+          "Importation strictement interdite aux commerçants"
+        ],
+        "conseil": "Tolérance zéro aux frontières."
+      }
+    },
+    {
+      "code_hs": "3004.90.00.00",
+      "designation": "Médicaments et spécialités pharmaceutiques",
+      "keywords": ["medicament", "medicaments", "pharmaceutique", "pilule", "antibiotique", "pommade medicale", "أدوية", "دواء", "صيدلاني"],
+      "micro_import": {
+        "statut": "INTERDIT",
+        "reference_legale": "Décret 25-170 (Domaine 6) — Médicaments exclus de la micro-importation",
+        "droit_douane_percent": 0,
+        "tva_percent": 0,
+        "autres_taxes": "Monopole opérateurs pharmaceutiques agréés",
+        "demarches": [
+          "Strictement interdit à la revente en micro-import",
+          "Seule une quantité strictement personnelle avec ordonnance nominative est tolérée pour le voyageur"
+        ],
+        "conseil": "Un auto-entrepreneur ne peut jamais importer de médicaments pour la revente."
+      },
+      "import_ordinaire": {
+        "statut": "INTERDIT",
+        "reference_legale": "Loi sanitaire & MIPH — AMM et agrément établissement pharmaceutique obligatoires",
+        "droit_douane_percent": 5,
+        "tva_percent": 9,
+        "autres_taxes": "Réservé aux établissements pharmaceutiques agréés avec AMM",
+        "demarches": [
+          "Autorisation de Mise sur le Marché (AMM) + agrément MIPH obligatoire",
+          "Interdit à tout importateur RC ordinaire non agréé"
+        ],
+        "conseil": "Strictement réservé aux laboratoires et grossistes pharmaceutiques agréés."
+      }
+    }
+  ]
+}
