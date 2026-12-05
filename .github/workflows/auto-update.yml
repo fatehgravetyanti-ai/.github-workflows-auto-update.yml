@@ -1,0 +1,77 @@
+name: Mise à jour automatique Douane DZ
+
+on:
+  schedule:
+    - cron: '0 2 * * *' # Exécution automatique chaque nuit à 02h00 UTC
+  push:
+    paths:
+      - 'tarif-douane-dz.json' # Vérifie et met à jour la version dès que vous modifiez le fichier
+  workflow_dispatch: # Permet de lancer le robot manuellement d'un clic dans l'onglet "Actions"
+
+permissions:
+  contents: write
+
+jobs:
+  update-douane-db:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Récupérer le dépôt
+        uses: actions/checkout@v4
+
+      - name: Valider le JSON, surveiller ANAE.dz et actualiser la version
+        run: |
+          node -e '
+          const fs = require("fs");
+
+          async function run() {
+            // 1. Lecture et validation de sécurité du fichier JSON
+            const raw = fs.readFileSync("tarif-douane-dz.json", "utf8");
+            const db = JSON.parse(raw);
+
+            if (!Array.isArray(db.items) || db.items.length < 10) {
+              throw new Error("Sécurité : Le fichier JSON est invalide ou contient moins de 10 produits.");
+            }
+
+            // 2. Vérification des mises à jour sur le portail officiel ANAE.dz
+            let anaeLastUpdate = db.anaeLastUpdate || "";
+            try {
+              const res = await fetch("https://anae.dz");
+              if (res.ok) {
+                const html = await res.text();
+                const match = html.match(/آخر تحديث:\s*([^<]+)/);
+                if (match && match[1]) {
+                  anaeLastUpdate = match[1].trim();
+                }
+              }
+            } catch (err) {
+              console.log("Portail ANAE temporairement inaccessible, poursuite de la validation locale.");
+            }
+
+            // 3. Mise à jour automatique de la version et de la date si changement détecté
+            const now = new Date();
+            const todayPrefix = now.toISOString().slice(0, 10).replace(/-/g, ".");
+            const currentHour = String(now.getUTCHours()).padStart(2, "0") + String(now.getUTCMinutes()).padStart(2, "0");
+
+            const anaeChanged = anaeLastUpdate && db.anaeLastUpdate !== anaeLastUpdate;
+            const pushedByUser = process.env.GITHUB_EVENT_NAME === "push";
+
+            if (anaeChanged || pushedByUser) {
+              if (anaeLastUpdate) db.anaeLastUpdate = anaeLastUpdate;
+              db.updatedAt = now.toISOString();
+              db.version = `${todayPrefix}.${currentHour}`;
+              fs.writeFileSync("tarif-douane-dz.json", JSON.stringify(db, null, 2) + "\n");
+              console.log("Base mise à jour avec succès -> Version :", db.version);
+            } else {
+              console.log("Aucun changement détecté. Version actuelle maintenue :", db.version);
+            }
+          }
+
+          run();
+          '
+
+      - name: Publier automatiquement sur GitHub
+        run: |
+          git config user.name "Patchi-Bot"
+          git config user.email "bot@patchi.dz"
+          git add tarif-douane-dz.json
+          git diff --staged --quiet || (git commit -m "chore(douane): mise à jour automatique version & ANAE" && git push)
